@@ -1,14 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
+import { Analytics } from "@vercel/analytics/next";
 import { Providers } from "./providers";
 import { Navbar } from "./layouts/Navbar";
 import { Footer } from "./layouts/Footer";
 import { readAllSiteContentLocales } from "./lib/content.server";
 import { readAllLocales } from "./lib/translations.server";
-import {
-  getAdminRoutePath,
-  isAuthenticatedAdmin,
-} from "./lib/admin-auth.server";
 import "../styles/index.css";
 
 export const viewport: Viewport = {
@@ -120,17 +117,18 @@ export default async function RootLayout({
 }: {
   children: ReactNode;
 }) {
-  const [siteContentByLocale, translations, adminAuth] = await Promise.all([
+  const [siteContentByLocale, translations] = await Promise.all([
     readAllSiteContentLocales(),
     readAllLocales(),
-    isAuthenticatedAdmin(),
   ]);
 
+  // Keep RootLayout free of cookies() so public routes stay statically pre-rendered,
+  // and avoid exposing adminRoutePath in public HTML/RSC payloads.
   const rootData = {
     siteContentByLocale,
     translations,
-    adminRoutePath: getAdminRoutePath(),
-    isAdminAuthenticated: adminAuth,
+    adminRoutePath: "",
+    isAdminAuthenticated: false,
     siteUrl: "https://ahmedmagdy.site",
   };
 
@@ -158,6 +156,7 @@ export default async function RootLayout({
           <main className="flex-1">{children}</main>
           <Footer />
         </Providers>
+        <Analytics />
       </body>
     </html>
   );

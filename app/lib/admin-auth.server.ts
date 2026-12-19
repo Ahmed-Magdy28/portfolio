@@ -1,8 +1,14 @@
-import { timingSafeEqual } from 'node:crypto';
+import { createHmac, timingSafeEqual } from 'node:crypto';
 import { cookies } from 'next/headers';
 
 const adminUsername = process.env.ADMIN_USERNAME ?? 'admin';
 const adminPassword = process.env.ADMIN_PASSWORD ?? 'change-me';
+const sessionSecret =
+  process.env.ADMIN_SESSION_SECRET ||
+  createHmac('sha256', 'portfolio-fallback-key').update(adminPassword).digest('hex');
+
+const ADMIN_COOKIE_NAME = '__portfolio_admin';
+const ADMIN_HINT_COOKIE_NAME = '__portfolio_admin_hint';
 
 const safeCompare = (left: string, right: string) => {
   const leftBuffer = Buffer.from(left);
@@ -13,6 +19,24 @@ const safeCompare = (left: string, right: string) => {
   }
 
   return timingSafeEqual(leftBuffer, rightBuffer);
+};
+
+// Sign the session payload with HMAC-SHA256 so cookies cannot be forged
+const signSessionToken = (username: string): string => {
+  const sig = createHmac('sha256', sessionSecret).update(username).digest('hex');
+  return `${username}.${sig}`;
+};
+
+const verifySessionToken = (token: string | undefined): boolean => {
+  if (!token) return false;
+  const dotIndex = token.lastIndexOf('.');
+  if (dotIndex <= 0) return false;
+
+  const username = token.slice(0, dotIndex);
+  if (!safeCompare(username, adminUsername)) return false;
+
+  const expectedToken = signSessionToken(adminUsername);
+  return safeCompare(token, expectedToken);
 };
 
 export const getAdminRoutePath = () => {
@@ -30,13 +54,13 @@ export async function isAuthenticatedAdmin(request?: Request): Promise<boolean> 
   } else {
     try {
       const cookieStore = await cookies();
-      cookieVal = cookieStore.get('__portfolio_admin')?.value;
+      cookieVal = cookieStore.get(ADMIN_COOKIE_NAME)?.value;
     } catch {
       // Outside request context
     }
   }
 
-  return cookieVal === adminUsername;
+  return verifySessionToken(cookieVal);
 }
 
 export async function requireAdmin(request?: Request) {
@@ -48,18 +72,31 @@ export async function requireAdmin(request?: Request) {
 
 export async function setAdminSessionCookie() {
   const cookieStore = await cookies();
-  cookieStore.set('__portfolio_admin', adminUsername, {
+  const maxAge = 60 * 60 * 24 * 7;
+  const isProd = process.env.NODE_ENV === 'production';
+
+  cookieStore.set(ADMIN_COOKIE_NAME, signSessionToken(adminUsername), {
     httpOnly: true,
-    maxAge: 60 * 60 * 24 * 7,
+    maxAge,
     path: '/',
     sameSite: 'lax',
-    secure: process.env.NODE_ENV === 'production',
+    secure: isProd,
+  });
+
+  // Non-sensitive hint cookie lets client components check auth only for logged-in admins
+  cookieStore.set(ADMIN_HINT_COOKIE_NAME, '1', {
+    httpOnly: false,
+    maxAge,
+    path: '/',
+    sameSite: 'lax',
+    secure: isProd,
   });
 }
 
 export async function clearAdminSessionCookie() {
   const cookieStore = await cookies();
-  cookieStore.delete('__portfolio_admin');
+  cookieStore.delete(ADMIN_COOKIE_NAME);
+  cookieStore.delete(ADMIN_HINT_COOKIE_NAME);
 }
 
 export async function verifyAdminCredentials(username: string, password: string): Promise<boolean> {
