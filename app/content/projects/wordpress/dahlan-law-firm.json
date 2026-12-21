@@ -1,0 +1,46 @@
+{
+  "en": {
+    "id": "dahlan-law-firm",
+    "title": "Dahlan Law Firm",
+    "featured": true,
+    "description": "Bilingual corporate website for a premier law and legal consultations firm in Saudi Arabia, engineered with custom responsive architecture and localized Arabic/English interfaces.",
+    "techStack": [
+      "WordPress",
+      "Astra Theme",
+      "Elementor Pro",
+      "Localization (i18n)",
+      "Performance Optimization",
+      "Responsive Design"
+    ],
+    "liveUrl": "https://dahlanlaw.com/dhlan/",
+    "fullDescription": "Dahlan Law Firm is an official corporate website for a distinguished law and legal consultancy firm based in Saudi Arabia (KSA). Delivered with precision using WordPress, Astra Theme, and responsive layout systems, the platform reflects institutional credibility and trust. Key deliverables include complete bilingual functionality (Arabic RTL and English LTR), comprehensive practice areas and services directory, client consultation inquiry forms, and optimized loading speeds across both desktop and mobile devices.",
+    "challenges": [
+      "Developing a fully bilingual (Arabic RTL / English LTR) layout adhering to Saudi corporate legal branding standards.",
+      "Structuring multi-tier legal consultation practice areas and attorney profiles with intuitive navigation.",
+      "Optimizing typography and media asset delivery (Alexandria Arabic font) for low latency across the GCC.",
+      "Ensuring pixel-perfect responsiveness and fast performance across all screen sizes and browsers."
+    ],
+    "image": "/uploads/DahlanLaw.png",
+    "icon": "/uploads/DahlanLaw.png",
+    "categoryIds": [
+      "wordpress"
+    ],
+    "timeline": "2 months ago",
+    "kind": "client",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.437Z"
+  },
+  "ar": {
+    "id": "dahlan-law-firm",
+    "title": "مكتب دحلان للمحاماة",
+    "description": "موقع إلكتروني متكامل وثنائي اللغة لشركة محاماة واستشارات قانونية كبرى في المملكة العربية السعودية، مبني بتصميم متجاوب وواجهات عربية وإنجليزية مخصصة.",
+    "fullDescription": "موقع شركة ومكتب دحلان للمحاماة والاستشارات القانونية في المملكة العربية السعودية. تم تطوير الموقع باستخدام WordPress وقالب Astra مع معايير تصميم حديثة تعكس الاحترافية والموثوقية العالية لمجال المحاماة والاستشارات. يتميز الموقع بدعم كامل للغتين العربية والإنجليزية مع توافق دقيق لاتجاهات القراءة (RTL/LTR)، وأقسام منظمة للخدمات القانونية والممارسات الاستشارية، ونماذج استشارات سريعة للعملاء، مع تحسين فائق لسرعة التحميل وتجربة التصفح على الهواتف والأجهزة المكتبية.",
+    "challenges": [
+      "بناء وتصميم موقع ثنائي اللغة (عربي RTL وإنجليزي LTR) يتوافق مع الهوية المؤسسية الراقية لشركات المحاماة في السعودية.",
+      "تنظيم وعرض مجالات الممارسة القانونية والاستشارات المختلفة بنظام تصفح سلس وتفاعلي.",
+      "تحسين أداء وسرعة تحميل الخطوط العربية (خط Alexandria) والأصول الرقمية لتوفير استجابة سريعة داخل منطقة الخليج.",
+      "ضمان التجاوب التام والتوافق الدقيق عبر مختلف المتصفحات والأجهزة المحمولة."
+    ],
+    "timeline": "منذ شهرين"
+  }
+}

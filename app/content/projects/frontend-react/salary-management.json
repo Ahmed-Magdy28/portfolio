@@ -1,0 +1,48 @@
+{
+  "en": {
+    "id": "salary-management",
+    "title": "Salary Management",
+    "featured": true,
+    "featuredPro": true,
+    "primaryRole": "Full-Stack Engineer",
+    "coreTech": "Next.js, NestJS & PostgreSQL",
+    "category": "Full-Stack HR & Analytics Platform",
+    "timeline": "2026",
+    "description": "High-performance HR salary management & compensation analytics platform built to manage 10,000+ employees across countries with sub-40ms API responses. Powered by a Turborepo + pnpm monorepo with Next.js, NestJS, Prisma, and PostgreSQL.",
+    "techStack": [
+      "Next.js (App Router)",
+      "NestJS",
+      "TypeScript",
+      "PostgreSQL 16",
+      "Prisma",
+      "Turborepo",
+      "TanStack Query",
+      "Recharts",
+      "Tailwind CSS",
+      "Zod"
+    ],
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/salary-management",
+    "liveUrl": "https://salary-management-orpin.vercel.app/",
+    "fullDescription": "Salary Management is a full-stack HR compensation and workforce analytics platform built to manage salaries for 10,000+ employees across multiple countries and answer \"how do we pay people?\" with sub-40ms API performance.\n\n• Monorepo Architecture (Turborepo + pnpm): Organized into apps/web (Next.js App Router, Tailwind CSS, TanStack Query, Recharts, shadcn-style UI), apps/api (NestJS on Express REST API), packages/db (Prisma schema with pg driver adapter, migrations, and deterministic 10,000-row Faker seed), and packages/shared (shared Zod schemas, DTO types, and constants).\n\n• Core Screens & Workflows: URL-persisted employee directory (/employees) with search, multi-filter, salary range, sorting, and pagination; transactional Excel/CSV bulk importer (/employees/import) supporting up to 10,000 rows with ready/problem row previews; unified add/edit forms (/employees/new, /employees/:id/edit); compensation insights (/insights) computing min, P25, median, mean, P75, and max per country, department, or job title; and interactive pay spread histograms (/pay-spread).\n\n• Engineering & Data Integrity: Salaries are stored strictly as whole-number integers in each employee's local currency, with all insights grouped per currency. Percentiles and histogram bands are computed directly in PostgreSQL using percentile_cont and width_bucket, delivering 6–40ms responses at 10,000 rows.\n\n• Quality & Deployment: Automated CI pipeline running build, typecheck, unit tests, and isolated E2E API tests against a dedicated test database, deployed across Neon (PostgreSQL), Render (NestJS API), and Vercel (Next.js web).",
+    "challenges": "Scaled PostgreSQL salary queries and statistical insights (min, P25, median, mean, P75, max via percentile_cont and histograms via width_bucket) to respond in 6–40ms across 10,000+ employee records., Eliminated floating-point currency bugs and mixed-currency distortion by enforcing whole-number integer salaries in local currency and grouping all analytics strictly per country/currency., Unified validation and type safety across Next.js and NestJS using a shared Zod schema package in a Turborepo monorepo with transactional Excel/CSV bulk imports and isolated E2E database testing.",
+    "icon": "💰",
+    "image": "/uploads/Salary Management.png",
+    "categoryIds": [
+      "frontend-react",
+      "backend-node"
+    ],
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.436Z"
+  },
+  "ar": {
+    "id": "salary-management",
+    "title": "Salary Management",
+    "description": "منصة عالية الأداء لإدارة رواتب الموظفين وتحليلات التعويضات مصممة لإدارة أكثر من 10,000 موظف عبر عدة دول باستجابة API أقل من 40 مللي ثانية، مبنية بهيكلية Turborepo + pnpm مع Next.js و NestJS و Prisma و PostgreSQL.",
+    "fullDescription": "Salary Management هي منصة متكاملة لإدارة رواتب الموظفين وتحليلات التعويضات لمديري الموارد البشرية، مصممة لإدارة رواتب 10,000+ موظف عبر دول مختلفة والإجابة على سؤال \"كيف ندفع للموظفين؟\" بسرعة استجابة أقل من 40 مللي ثانية.\n\n• هيكلية Monorepo (Turborepo + pnpm): مقسمة إلى apps/web (تطبيق Next.js App Router مع Tailwind CSS و TanStack Query و Recharts ومكونات بنمط shadcn)، و apps/api (خادم NestJS على Express مع REST API)، و packages/db (مخطط Prisma مع محول pg والتهجير وبذر بيانات Faker لـ 10,000 موظف في ~3 ثوانٍ)، و packages/shared (مخططات Zod وأنواع DTO والثوابت المشتركة بين الويب والـ API).\n\n• الشاشات وسير العمل الأساسية: دليل الموظفين (/employees) مع بحث وفلترة متعددة وحفظ الفلاتر في الرابط (URL) ونطاق الرواتب والترتيب والترقيم؛ استيراد جماعي من Excel و CSV (/employees/import) يدعم حتى 10,000 صف مع معاينة الصفوف الجاهزة والتي بها أخطاء وتنفيذها في معاملة واحدة؛ نماذج إضافة وتعديل موحدة؛ صفحة الإحصائيات (/insights) لحساب الحد الأدنى و P25 والوسيط والمتوسط و P75 والحد الأقصى حسب الدولة أو القسم أو المسمى الوظيفي؛ ومخطط توزيع الرواتب التكراري (/pay-spread).\n\n• القرارات الهندسية وسلامة البيانات: تخزين الرواتب كأرقام صحيحة بدون كسور بعملة الموظف المحلية مع فصل جميع التحليلات حسب العملة، وحساب المئينات والمدرجات التكرارية مباشرة داخل PostgreSQL عبر percentile_cont و width_bucket بزمن استجابة 6–40 مللي ثانية لـ 10,000 سجل.\n\n• الجودة والنشر: خط CI مؤتمت يشغّل البناء وفحص الأنواع واختبارات الوحدة واختبارات E2E معزولة لقاعدة البيانات، ومنشور على Neon (PostgreSQL) و Render (NestJS API) و Vercel (Next.js).",
+    "challenges": "تحسين استعلامات الرواتب والإحصائيات التحليلية في PostgreSQL (حساب المئينات عبر percentile_cont والمدرجات التكرارية عبر width_bucket) لتعمل خلال 6 إلى 40 مللي ثانية لـ 10,000 موظف., منع أخطاء الكسور العشرية واختلاط العملات عبر اعتماد أرقام صحيحة للرواتب بالعملة المحلية وفصل التحليلات حسب الدولة والعملة., توحيد التحقق من البيانات والأنواع بين Next.js و NestJS عبر حزمة Zod مشتركة داخل Turborepo مع دعم الاستيراد الجماعي المعاملاتي من Excel/CSV واختبارات E2E معزولة.",
+    "primaryRole": "مهندس برمجيات Full-Stack",
+    "category": "منصة موارد بشرية وتحليلات متكاملة",
+    "timeline": "2026"
+  }
+}

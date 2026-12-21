@@ -1,0 +1,60 @@
+{
+  "en": {
+    "id": "al-nahla-group",
+    "title": "Al-Nahla Group — Real Estate & Projects Portal",
+    "description": "Project lifecycle content management and status taxonomy tracking newly launched, in-progress, and completed real estate developments.",
+    "featured": true,
+    "featuredPro": false,
+    "categoryIds": [
+      "wordpress"
+    ],
+    "techStack": [
+      "WordPress",
+      "Project Taxonomy",
+      "Content Governance",
+      "Corporate CMS"
+    ],
+    "icon": "🏢",
+    "primaryRole": "WordPress Content & Lifecycle Specialist",
+    "coreTech": "WordPress CMS",
+    "category": "Corporate / Real Estate & Projects",
+    "timeline": "Ongoing",
+    "kind": "client",
+    "status": "published",
+    "fullDescription": "Managed structured project lifecycle updates for Al-Nahla Group (النهلة جروب), maintaining clear visibility across newly launched developments, active in-progress builds, and completed properties. Focused on stakeholder readability, accurate status taxonomy, and clean content governance.",
+    "challenges": "Keeping multi-stage real estate project statuses synchronized across corporate pages so investors and clients always see accurate milestone progress without stale information.",
+    "highlights": [
+      "Clear 3-tier project status taxonomy: Newly Launched, In Progress, and Completed",
+      "Consistent property spec sheets and media galleries for stakeholder readability",
+      "Clean content governance preventing stale listings or mismatched milestones"
+    ],
+    "metrics": [
+      {
+        "label": "Taxonomy",
+        "value": "3 Lifecycle Stages"
+      },
+      {
+        "label": "Focus",
+        "value": "Stakeholder Clarity"
+      },
+      {
+        "label": "Sector",
+        "value": "Real Estate"
+      }
+    ]
+  },
+  "ar": {
+    "title": "النهلة جروب — بوابة المشاريع العقارية",
+    "description": "إدارة تحديثات دورة حياة المشاريع العقارية وتصنيفها بدقة بين المشاريع المطروحة حديثاً، وقيد التنفيذ، والمكتملة.",
+    "primaryRole": "أخصائي إدارة محتوى ودورة مشاريع ووردبريس",
+    "category": "شركات / تطوير عقاري ومشاريع",
+    "timeline": "مستمر",
+    "fullDescription": "إدارة التحديثات الدورية لدورة حياة المشاريع لشركة النهلة جروب، مع توضيح حالة كل مشروع بدقة (طرح جديد، قيد التنفيذ، مكتمل). التركيز على وضوح العرض لأصحاب المصلحة والمستثمرين وحوكمة المحتوى.",
+    "challenges": "مزامنة حالات المشاريع العقارية متعددة المراحل عبر صفحات الموقع لضمان عرض أحدث نسب الإنجاز والمواصفات بدقة دائمة.",
+    "highlights": [
+      "تصنيف واضح لحالات المشاريع: مطروح حديثاً، قيد التنفيذ، ومكتمل",
+      "توحيد بطاقات المواصفات والمعارض البصرية لسهولة قراءة المستثمرين",
+      "حوكمة محتوى تمنع تضارب البيانات أو بقاء حالات قديمة"
+    ]
+  }
+}

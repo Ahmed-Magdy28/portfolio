@@ -1,0 +1,33 @@
+{
+  "en": {
+    "id": "alborg-diagnostics",
+    "title": "AlBorg Diagnostics",
+    "description": "Multi-region web infrastructure administration, optimization, and localization for AlBorg Diagnostics across 6 GCC countries sustaining 99.8% uptime.",
+    "featured": false,
+    "categoryIds": [
+      "wordpress"
+    ],
+    "techStack": [
+      "WordPress",
+      "Web Infrastructure",
+      "Performance Optimization",
+      "Localization (i18n)",
+      "Multi-Region Hosting"
+    ],
+    "fullDescription": "Administered, updated, and optimized multi-region web infrastructure for AlBorg Diagnostics across 6 GCC countries (KSA, UAE, Kuwait, Oman, Qatar, Bahrain), sustaining 99.8% uptime and consistent localized content during web development tenure at Digitect.",
+    "challenges": "Administered, updated, and optimized multi-region web infrastructure for AlBorg Diagnostics across 6 GCC countries sustaining 99.8% uptime and consistent localized content.",
+    "primaryRole": "Junior Web Developer (Digitect)",
+    "coreTech": "WordPress, Web Infrastructure, i18n",
+    "kind": "client",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.437Z"
+  },
+  "ar": {
+    "id": "alborg-diagnostics",
+    "title": "مختبرات البرج للتشخيص (AlBorg Diagnostics)",
+    "description": "إدارة وتحديث وتحسين البنية التحتية لمواقع مختبرات البرج للتشخيص عبر 6 دول خليجية مع ضمان وقت تشغيل 99.8% وتناسق المحتوى المحلي.",
+    "fullDescription": "إدارة وتحديث وتحسين البنية التحتية لمواقع مختبرات البرج للتشخيص (AlBorg Diagnostics) عبر 6 دول خليجية (السعودية، الإمارات، الكويت، عُمان، قطر، البحرين)، مع ضمان وقت تشغيل 99.8% وتناسق المحتوى المحلي أثناء العمل في شركة Digitect.",
+    "challenges": "إدارة وتحديث البنية التحتية عبر 6 دول خليجية مع استمرارية التشغيل بنسبة 99.8% ودقة توطين المحتوى.",
+    "primaryRole": "مطور ويب مبتدئ (Digitect)"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "en": {
+    "id": "ahmed-elementor-addons",
+    "title": "Ahmed Elementor Addons",
+    "description": "Modular, performance-first WordPress plugin extending Elementor Free with Pro-grade widgets, 25 conditional WooCommerce widgets, Motion Effects, Custom CSS, and XSS-hardened attributes.",
+    "featured": true,
+    "featuredPro": true,
+    "categoryIds": [
+      "wordpress"
+    ],
+    "techStack": [
+      "PHP 8+ (strict_types)",
+      "WordPress Plugin API",
+      "Elementor Free",
+      "WooCommerce",
+      "Vanilla JS",
+      "RTL/LTR CSS",
+      "Python CI",
+      "GitHub Actions"
+    ],
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/ahmed-elementor-addons",
+    "icon": "🧩",
+    "primaryRole": "Plugin Author & Lead Architect",
+    "coreTech": "WordPress / Elementor / PHP",
+    "category": "Open-Source WordPress Plugin",
+    "timeline": "2026",
+    "kind": "plugin",
+    "status": "published",
+    "fullDescription": "A modular, performance-first WordPress plugin that brings Elementor Pro-grade capabilities to Elementor Free. Features strict OOP architecture with files kept under 150 lines, declare(strict_types=1), full PHPDoc coverage, 25 conditional WooCommerce widgets loaded only when WooCommerce is active, Motion Effects (scroll, mouse parallax/3D tilt, CSS sticky), Custom CSS with selector scoping, and XSS-hardened Custom HTML Attributes. Assets load strictly on demand via wp_register_* with vanilla JS and full RTL/LTR CSS support, backed by Python test.py + build.py, GitHub Actions releases, and a transient-cached GitHub auto-updater.",
+    "challenges": "Delivering rich visual motion effects, dynamic CSS injection, and 25 WooCommerce widgets without bloating frontend bundles or introducing XSS/attribute-injection vulnerabilities.",
+    "highlights": [
+      "Strict OOP PHP (declare(strict_types=1)), modular files under 150 lines, full PHPDoc",
+      "25 conditional WooCommerce widgets registered only when WooCommerce exists",
+      "Motion Effects (scroll, mouse parallax/3D tilt, CSS sticky) + Custom CSS (selector)",
+      "XSS-hardened Custom HTML Attributes with strict allowlists and sanitization",
+      "On-demand wp_register_* assets, zero jQuery (vanilla JS), RTL/LTR CSS",
+      "Automated Python test.py + build.py, GitHub Actions CI, and transient-cached auto-updater"
+    ],
+    "metrics": [
+      {
+        "label": "WooCommerce",
+        "value": "25 Widgets"
+      },
+      {
+        "label": "Module Cap",
+        "value": "<150 Lines"
+      },
+      {
+        "label": "Frontend",
+        "value": "On-Demand Vanilla JS"
+      },
+      {
+        "label": "CI/CD",
+        "value": "GitHub Actions"
+      }
+    ]
+  },
+  "ar": {
+    "title": "Ahmed Elementor Addons — إضافة إليمينتور",
+    "description": "إضافة ووردبريس معيارية عالية الأداء توسّع Elementor Free بعناصر احترافية، و25 ودجت متجر WooCommerce شرطية، وتأثيرات حركة، وCSS مخصص، وسمات HTML محصّنة ضد XSS.",
+    "primaryRole": "مؤلف ومهندس الإضافة",
+    "category": "إضافة ووردبريس مفتوحة المصدر",
+    "timeline": "2026",
+    "fullDescription": "إضافة ووردبريس معيارية مصممة للأداء أولاً وتوفر قدرات بمستوى Elementor Pro لمستخدمي النسخة المجانية. مبنية ببنية كائنية صارمة (OOP) مع الحفاظ على الملفات أقل من 150 سطراً و declare(strict_types=1) وتوثيق PHPDoc، وتضم 25 ودجت لـ WooCommerce تُحمّل فقط عند تفعيله، وتأثيرات حركة (التمرير، Parallax/3D، التثبيت CSS Sticky)، وCSS مخصص بنطاق selector، وسمات HTML محصّنة ضد ثغرات XSS. تعتمد على تحميل الأصول عند الطلب فقط عبر wp_register_* و Vanilla JS ودعم كامل لـ RTL/LTR، مع أتمتة الاختبار والبناء بـ Python وGitHub Actions ومحدّث تلقائي مخبّأ عبر Transients.",
+    "challenges": "تقديم تأثيرات حركة متقدمة وحقن CSS و25 ودجت للتجارة الإلكترونية دون إثقال واجهة الموقع أو فتح ثغرات حقن الأكواد والسمات.",
+    "highlights": [
+      "كود PHP كائني صارم (strict_types=1) بملفات معيارية أقل من 150 سطراً",
+      "25 ودجت WooCommerce شرطية لا تُحمّل إلا عند وجود WooCommerce",
+      "تأثيرات حركة متقدمة وCSS مخصص مع حماية صارمة لسمات HTML ضد XSS",
+      "تحميل أصول عند الطلب عبر wp_register_* بدون jQuery مع دعم RTL/LTR",
+      "اختبارات وبناء مؤتمت عبر Python وGitHub Actions وتحديث تلقائي عبر GitHub"
+    ]
+  }
+}

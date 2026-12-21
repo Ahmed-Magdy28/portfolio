@@ -1,0 +1,51 @@
+{
+  "en": {
+    "id": "task-management",
+    "title": "The Wild Oasis",
+    "featured": true,
+    "description": "A hotel operations dashboard for managing cabins, bookings, guests, check-ins, and daily business activity from one place.",
+    "techStack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "TanStack React Query",
+      "Supabase",
+      "styled-components",
+      "React Hook Form",
+      "React Router",
+      "Recharts",
+      "StyledComponents"
+    ],
+    "liveUrl": "https://the-wild-oasis-seven-lime.vercel.app/",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/the-wild-oasis",
+    "fullDescription": "The Wild Oasis is a hotel operations dashboard designed for staff to manage daily business activities efficiently from a single interface. It provides a centralized system for handling cabins, bookings, guests, check-ins, check-outs, and account settings. The application is built with React 19, TypeScript, and Vite, using Supabase as the backend service for authentication and data management. It features secure authentication with protected routes, a dashboard with business metrics and charts, and full CRUD functionality for cabins and bookings. The system also includes guest management workflows, real-time booking operations, and customizable account settings with dark mode support. The project is structured using a feature-based architecture, separating domain logic, UI components, services, hooks, and context providers to ensure scalability and maintainability.",
+    "challenges": [
+      "Designing a feature-based architecture that keeps complex domains like bookings, cabins, and guests isolated yet reusable.",
+      "Managing authentication and route protection securely using Supabase while maintaining a smooth user experience.",
+      "Handling synchronized state between React Query cache and Supabase backend without data inconsistencies.",
+      "Building a clean and scalable UI system for dashboards, tables, and forms with reusable components.",
+      "Implementing real-time-like updates for bookings and check-in/check-out workflows while preserving performance."
+    ],
+    "image": "/uploads/08eb160b89cb3638b3b17b5a0b9f33da.png",
+    "icon": "/uploads/124735e44f47c07547683d76b11d8d91.png",
+    "categoryIds": [
+      "frontend-react"
+    ],
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "task-management",
+    "title": "The Wild Oasis",
+    "description": "لوحة تحكم لإدارة عمليات فندق تتيح إدارة الكبائن والحجوزات والعملاء وعمليات تسجيل الدخول والخروج والأنشطة اليومية من مكان واحد.",
+    "fullDescription": "The Wild Oasis هو نظام لإدارة عمليات فندق تم تصميمه لمساعدة الموظفين على إدارة الأنشطة اليومية بكفاءة من خلال واجهة واحدة. يوفر نظامًا مركزيًا لإدارة الكبائن والحجوزات والعملاء وعمليات تسجيل الدخول والخروج وإعدادات الحساب. تم بناء التطبيق باستخدام React 19 و TypeScript و Vite، مع استخدام Supabase كخدمة باك إند للمصادقة وإدارة البيانات. يتضمن النظام مصادقة آمنة مع مسارات محمية، ولوحة تحكم تحتوي على مؤشرات أداء ورسوم بيانية، بالإضافة إلى دعم كامل لعمليات CRUD لإدارة الكبائن والحجوزات. كما يشمل النظام سير عمل لإدارة العملاء، وعمليات حجز شبه فورية، وإعدادات حساب قابلة للتخصيص مع دعم الوضع الليلي. يعتمد المشروع على بنية قائمة على الميزات (Feature-Based Architecture)، حيث يتم فصل منطق الدومين، ومكونات الواجهة، والخدمات، والـ hooks، ومزودي السياق لضمان قابلية التوسع وسهولة الصيانة.",
+    "challenges": [
+      "تصميم بنية قائمة على الميزات تفصل بين مجالات معقدة مثل الحجوزات والكبائن والعملاء مع الحفاظ على إمكانية إعادة الاستخدام.",
+      "إدارة المصادقة وحماية المسارات بشكل آمن باستخدام Supabase مع الحفاظ على تجربة مستخدم سلسة.",
+      "مزامنة الحالة بين React Query و Supabase دون حدوث تعارض في البيانات.",
+      "بناء نظام واجهة نظيف وقابل للتوسع للوحات التحكم والجداول والنماذج باستخدام مكونات قابلة لإعادة الاستخدام.",
+      "تنفيذ تحديثات شبه فورية لعمليات الحجز وتسجيل الدخول والخروج مع الحفاظ على الأداء."
+    ]
+  }
+}

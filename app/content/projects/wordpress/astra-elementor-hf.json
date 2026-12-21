@@ -1,0 +1,72 @@
+{
+  "en": {
+    "id": "astra-elementor-hf",
+    "title": "Astra Elementor Header & Footer",
+    "description": "Lightweight OOP WordPress plugin integrating Elementor with Astra hooks (astra_header / astra_footer) with zero frontend database queries and hardened security.",
+    "featured": true,
+    "featuredPro": true,
+    "categoryIds": [
+      "wordpress"
+    ],
+    "techStack": [
+      "PHP 8+ (OOP)",
+      "WordPress Hooks",
+      "Astra Theme",
+      "Elementor",
+      "wp_options Cache",
+      "Python Release",
+      "GitHub Actions"
+    ],
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/astra-elementor-hf",
+    "icon": "⚡",
+    "primaryRole": "Plugin Author & Security Engineer",
+    "coreTech": "WordPress / Astra / Elementor",
+    "category": "Open-Source WordPress Plugin",
+    "timeline": "2026",
+    "kind": "plugin",
+    "status": "published",
+    "fullDescription": "A lightweight, zero-overhead OOP WordPress plugin that seamlessly integrates Elementor templates with Astra theme hooks (astra_header and astra_footer). Engineered for zero frontend database queries by caching active template IDs in autoloaded wp_options and auto-syncing on publish, draft, trash, and delete transitions. Hardened with ABSPATH guards, nonces, edit_post capability checks, strict allowlists, a 301 redirect blocking direct CPT indexing for non-editors, FOUC prevention via wp_enqueue_scripts, and automated Python + GitHub Actions .zip releases.",
+    "challenges": "Eliminating frontend WP_Query overhead on every page load while preventing FOUC (Flash of Unstyled Content) and blocking search engines from indexing internal header/footer CPT URLs.",
+    "highlights": [
+      "Zero frontend DB queries via autoloaded wp_options cache auto-synced on post transitions",
+      "Direct integration with astra_header and astra_footer hooks",
+      "Hardened with ABSPATH guards, nonces, edit_post checks, and strict allowlists",
+      "301 redirect blocking direct CPT indexing for non-editors + FOUC prevention",
+      "Automated Python + GitHub Actions .zip release pipeline"
+    ],
+    "metrics": [
+      {
+        "label": "Frontend Queries",
+        "value": "0 DB Queries"
+      },
+      {
+        "label": "FOUC",
+        "value": "Prevented"
+      },
+      {
+        "label": "Security",
+        "value": "Nonces + Allowlists"
+      },
+      {
+        "label": "Releases",
+        "value": "Automated .zip"
+      }
+    ]
+  },
+  "ar": {
+    "title": "Astra Elementor Header & Footer — ربط أسترا بإليمينتور",
+    "description": "إضافة ووردبريس خفيفة ببنية OOP لربط قوالب Elementor بخطّافات قالب Astra مع صفر استعلامات قاعدة بيانات في الواجهة الأمامية وحماية أمنية متكاملة.",
+    "primaryRole": "مؤلف الإضافة ومهندس الأمان",
+    "category": "إضافة ووردبريس مفتوحة المصدر",
+    "timeline": "2026",
+    "fullDescription": "إضافة ووردبريس خفيفة الوزن ببنية كائنية (OOP) تدمج قوالب Elementor مع خطّافات قالب Astra (`astra_header` و `astra_footer`) بدون أي استعلامات قاعدة بيانات في الواجهة الأمامية، عبر تخزين المعرفات النشطة في `wp_options` المحمّلة تلقائياً ومزامنتها فوراً عند النشر أو المسودة أو الحذف. محصّنة بحراسة ABSPATH وNonces وفحص صلاحيات `edit_post` وقوائم السماح، مع إعادة توجيه 301 لمنع أرشفة الـ CPT مباشرة لغير المحررين، ومنع وميض التنسيق (FOUC) عبر `wp_enqueue_scripts`، وإصدارات `.zip` مؤتمتة عبر Python وGitHub Actions.",
+    "challenges": "إلغاء استعلامات قاعدة البيانات المتكررة في كل صفحة مع منع وميض المحتوى غير المنسق (FOUC) ومنع محركات البحث من أرشفة روابط القوالب الداخلية.",
+    "highlights": [
+      "صفر استعلامات قاعدة بيانات في الواجهة عبر تخزين wp_options ومزامنة تلقائية",
+      "تكامل مباشر مع خطّافات astra_header و astra_footer",
+      "تحصين أمني كامل: ABSPATH وNonces وصلاحيات edit_post وقوائم سماح",
+      "إعادة توجيه 301 لمنع أرشفة القوالب ومنع FOUC عبر wp_enqueue_scripts",
+      "خط إصدار مؤتمت لملفات .zip عبر Python وGitHub Actions"
+    ]
+  }
+}

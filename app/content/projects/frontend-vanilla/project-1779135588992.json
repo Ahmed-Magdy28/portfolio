@@ -1,0 +1,53 @@
+{
+  "en": {
+    "id": "project-1779135588992",
+    "title": "Forkify",
+    "description": "A modern recipe application that allows users to search for over 1,000,000 recipes, view ingredients, adjust servings, and bookmark favorite recipes.",
+    "featured": false,
+    "techStack": [
+      "JavaScript (ES6+)",
+      "HTML",
+      "CSS",
+      "MVC Architecture",
+      "Parcel",
+      "LocalStorage"
+    ],
+    "fullDescription": "Forkify is a modern recipe web application built as a learning project from Jonas Schmedtmann’s JavaScript course. The app allows users to search through more than 1,000,000 recipes, view detailed recipe information including cooking time and ingredients, and dynamically adjust ingredient quantities based on servings. Users can also bookmark favorite recipes using LocalStorage and upload their own custom recipes to the platform. The project is built using modern JavaScript (ES6+) with a modular architecture and MVC pattern to improve maintainability and scalability. It is fully responsive and optimized for a seamless experience across mobile, tablet, and desktop devices.",
+    "challenges": [
+      "Understanding and implementing the MVC architecture with modular JavaScript structure.",
+      "Managing application state and dynamically updating the UI during searches and serving adjustments.",
+      "Handling asynchronous API requests and recipe data fetching efficiently.",
+      "Implementing bookmark persistence using LocalStorage.",
+      "Building a responsive UI that works smoothly across multiple screen sizes.",
+      "Learning modern JavaScript concepts such as private class fields and ES6 modules."
+    ],
+    "copyright": "© Copyright by Jonas Schmedtmann. Use for learning or your portfolio. Don't use to teach. Don't claim as your own.",
+    "categoryIds": [
+      "frontend-vanilla"
+    ],
+    "liveUrl": "https://forkify-pearl.vercel.app/",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/forkify",
+    "icon": "https://forkify-pearl.vercel.app/favicon.38ab3f7a.png",
+    "image": "/uploads/5fac3af021e9b9b4934280555252172b.png",
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "project-1779135588992",
+    "title": "Forkify",
+    "description": "تطبيق وصفات حديث يتيح للمستخدمين البحث بين أكثر من مليون وصفة، عرض المكونات، تعديل عدد الحصص، وحفظ الوصفات المفضلة.",
+    "fullDescription": "Forkify هو تطبيق ويب حديث للوصفات تم تطويره كمشروع تعليمي ضمن دورة JavaScript الخاصة بـ Jonas Schmedtmann. يتيح التطبيق للمستخدمين البحث بين أكثر من 1,000,000 وصفة، عرض تفاصيل الوصفات مثل وقت الطهي والمكونات، وتعديل كميات المكونات ديناميكيًا بناءً على عدد الحصص المطلوبة. كما يمكن للمستخدمين حفظ وصفاتهم المفضلة باستخدام LocalStorage وإضافة وصفاتهم الخاصة إلى المنصة. يعتمد المشروع على JavaScript الحديثة (ES6+) مع بنية Modular Architecture ونمط MVC لتحسين تنظيم الكود وقابلية التوسع والصيانة. التطبيق متجاوب بالكامل ويوفر تجربة استخدام سلسة على الهواتف والأجهزة اللوحية وأجهزة سطح المكتب.",
+    "challenges": [
+      "فهم وتطبيق بنية MVC باستخدام هيكل JavaScript modular.",
+      "إدارة حالة التطبيق وتحديث واجهة المستخدم ديناميكيًا أثناء عمليات البحث وتعديل الحصص.",
+      "التعامل مع طلبات API غير المتزامنة وجلب بيانات الوصفات بكفاءة.",
+      "تنفيذ نظام حفظ الوصفات باستخدام LocalStorage.",
+      "بناء واجهة متجاوبة تعمل بسلاسة على مختلف أحجام الشاشات.",
+      "تعلم مفاهيم JavaScript الحديثة مثل private class fields و ES6 modules."
+    ],
+    "primaryRole": "software engineer",
+    "category": "other",
+    "timeline": "Q2 2026"
+  }
+}

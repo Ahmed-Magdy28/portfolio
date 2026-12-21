@@ -1,0 +1,43 @@
+{
+  "en": {
+    "id": "printf-clone",
+    "title": "Custom Printf (C)",
+    "description": "A reimplementation of the C printf function built in collaboration with a teammate to understand variadic functions and formatted output in C.",
+    "techStack": [
+      "C",
+      "Unix System Calls",
+      "Variadic Functions",
+      "Memory Management",
+      "Linux"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/printf",
+    "fullDescription": "Custom Printf is a low-level systems programming project written in C that replicates the behavior of the standard printf function. The project was developed collaboratively with a teammate to deepen understanding of variadic functions, formatted string parsing, and output handling in C. It focuses on how format specifiers are processed internally and how arguments are dynamically handled at runtime. This project provides strong insight into how core C standard library functions are implemented under the hood.",
+    "challenges": [
+      "Understanding and implementing variadic functions using stdarg.h.",
+      "Parsing format strings and handling multiple specifiers correctly.",
+      "Managing different data types and their formatting output.",
+      "Ensuring correct output behavior without using standard printf.",
+      "Collaborating with a teammate on low-level C system design."
+    ],
+    "categoryIds": [
+      "systems-cshell"
+    ],
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "printf-clone",
+    "title": "دالة Printf مخصصة (C)",
+    "description": "إعادة تنفيذ دالة printf في لغة C بهدف فهم الدوال المتغيرة (Variadic Functions) وطباعة النصوص المنسقة.",
+    "fullDescription": "Custom Printf هو مشروع برمجة أنظمة منخفض المستوى مكتوب بلغة C يقوم بإعادة تنفيذ سلوك الدالة القياسية printf. تم تطوير المشروع بشكل تعاوني مع زميل بهدف فهم أعمق للدوال المتغيرة (variadic functions)، وتحليل سلاسل التنسيق (format strings)، وآلية التعامل مع الإخراج في C. يركز المشروع على كيفية معالجة محددات التنسيق (format specifiers) داخليًا وكيفية تمرير ومعالجة المعاملات أثناء التشغيل. يوفر هذا المشروع فهمًا قويًا لكيفية بناء وظائف المكتبة القياسية في C من الداخل.",
+    "challenges": [
+      "فهم وتنفيذ الدوال المتغيرة باستخدام stdarg.h.",
+      "تحليل سلاسل التنسيق والتعامل مع عدة محددات بشكل صحيح.",
+      "إدارة أنواع البيانات المختلفة وطريقة تنسيقها في الإخراج.",
+      "ضمان سلوك طباعة صحيح بدون استخدام printf الجاهزة.",
+      "التعاون مع زميل في تصميم نظام منخفض المستوى بلغة C."
+    ]
+  }
+}

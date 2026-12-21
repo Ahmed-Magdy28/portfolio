@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { AdminCard } from "./ui/AdminCard";
 import { AdminButton } from "./ui/AdminButton";
+import { AdminScopedProjectsManager } from "./AdminScopedProjectsManager";
 import { cn } from "../ui/utils";
 import type { ContentLocale, SiteContent } from "../../lib/content.server";
 import type { Locale, TranslationKeys } from "../../i18n/translations";
@@ -268,6 +269,8 @@ export const AdminView = ({
           </AdminCard>
         ))}
       </div>
+
+      <AdminScopedProjectsManager />
 
       <div className="grid gap-8 lg:grid-cols-2">
         <AdminCard

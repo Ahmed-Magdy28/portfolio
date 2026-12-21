@@ -1,0 +1,40 @@
+{
+  "en": {
+    "id": "manko-restaurant",
+    "title": "Manko Restaurant",
+    "featured": true,
+    "description": "Custom responsive WordPress website developed from scratch for luxury dining client in KSA at Digitect, reducing page load times by 25%.",
+    "techStack": [
+      "WordPress",
+      "Elementor Pro"
+    ],
+    "liveUrl": "https://manko-ksa.com/home-2025/",
+    "fullDescription": "Manko Restaurant is a high-end restaurant website built using WordPress and Elementor Pro. The project involved converting detailed UI/UX designs into fully responsive, pixel-perfect layouts. The website was optimized for performance, mobile responsiveness, and cross-browser compatibility to ensure a seamless user experience. It is a production-ready platform actively serving customers in KSA.",
+    "challenges": [
+      "Implementing pixel-accurate UI from design files using Elementor.",
+      "Optimizing performance for a visually rich restaurant website.",
+      "Ensuring consistent behavior across browsers and devices.",
+      "Delivering a production-ready website under real-world constraints."
+    ],
+    "icon": "https://manko-ksa.com/wp-content/uploads/2025/06/logo.png",
+    "image": "/uploads/0d4f47e97666a3d078a978d472508209.png",
+    "categoryIds": [
+      "wordpress"
+    ],
+    "kind": "client",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "manko-restaurant",
+    "title": "Manko Restaurant",
+    "description": "موقع مخصص لمطعم فاخر في المملكة العربية السعودية تم تطويره من الصفر لشركة Digitect، مع تقليل وقت التحميل بنسبة 25%.",
+    "fullDescription": "Manko Restaurant هو موقع مطعم فاخر تم تطويره باستخدام WordPress و Elementor Pro. تضمن المشروع تحويل تصميمات UI/UX التفصيلية إلى واجهات متجاوبة ودقيقة على مستوى البكسل. تم تحسين الموقع من حيث الأداء وسرعة التحميل والتوافق مع الأجهزة المحمولة والمتصفحات المختلفة لضمان تجربة مستخدم سلسة. الموقع جاهز للإنتاج ويُستخدم فعليًا لخدمة العملاء في المملكة العربية السعودية.",
+    "challenges": [
+      "تنفيذ واجهات دقيقة على مستوى البكسل اعتمادًا على تصميمات جاهزة باستخدام Elementor.",
+      "تحسين الأداء لموقع غني بالعناصر البصرية.",
+      "ضمان التوافق الكامل عبر مختلف المتصفحات والأجهزة.",
+      "تسليم موقع جاهز للإنتاج ضمن قيود ومتطلبات واقعية."
+    ]
+  }
+}

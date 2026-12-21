@@ -1,0 +1,43 @@
+{
+  "en": {
+    "id": "sorting-algorithms",
+    "title": "Sorting Algorithms (C)",
+    "description": "A C implementation of fundamental sorting algorithms built to understand algorithm design and time complexity analysis.",
+    "techStack": [
+      "C",
+      "Algorithms",
+      "Data Structures",
+      "Linux",
+      "Big-O Analysis"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/sorting_algorithms",
+    "fullDescription": "Sorting Algorithms is a low-level computer science project written in C to implement and study classic sorting techniques. The project focuses on understanding how different sorting algorithms work internally, including their logic, efficiency, and time complexity behavior. It serves as a hands-on exploration of algorithmic thinking, memory management, and performance analysis in C. This project helped strengthen foundational knowledge in data structures and algorithms while improving problem-solving skills in a systems-level language.",
+    "challenges": [
+      "Understanding and implementing multiple sorting algorithms from scratch in C.",
+      "Analyzing and comparing time complexity (Big-O) of different approaches.",
+      "Managing memory and array manipulation at a low level.",
+      "Translating theoretical algorithms into working C implementations.",
+      "Improving algorithmic thinking and problem decomposition skills."
+    ],
+    "categoryIds": [
+      "systems-cshell"
+    ],
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "sorting-algorithms",
+    "title": "خوارزميات الفرز (C)",
+    "description": "تنفيذ بلغة C لخوارزميات الفرز الأساسية بهدف فهم تصميم الخوارزميات وتحليل التعقيد الزمني.",
+    "fullDescription": "Sorting Algorithms هو مشروع علوم حاسب منخفض المستوى مكتوب بلغة C يهدف إلى تنفيذ ودراسة خوارزميات الفرز الكلاسيكية. يركز المشروع على فهم كيفية عمل هذه الخوارزميات داخليًا، بما في ذلك المنطق، الكفاءة، وسلوك التعقيد الزمني. يمثل المشروع تجربة عملية في التفكير الخوارزمي، إدارة الذاكرة، وتحليل الأداء في لغة C. ساعد هذا المشروع على تعزيز الأساسيات في هياكل البيانات والخوارزميات وتحسين مهارات حل المشكلات على مستوى الأنظمة.",
+    "challenges": [
+      "فهم وتنفيذ عدة خوارزميات فرز من الصفر باستخدام C.",
+      "تحليل ومقارنة التعقيد الزمني (Big-O) بين الطرق المختلفة.",
+      "إدارة الذاكرة والتعامل مع المصفوفات على مستوى منخفض.",
+      "تحويل الخوارزميات النظرية إلى تطبيقات عملية بلغة C.",
+      "تحسين التفكير الخوارزمي وتقسيم المشكلات بشكل فعال."
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "en": {
+    "id": "funfacts",
+    "title": "FunFacts",
+    "description": "A Flutter application that displays random fun facts, built to practice API handling, state management, and UI development.",
+    "techStack": [
+      "Flutter",
+      "Dart",
+      "Dio",
+      "Provider",
+      "Shared Preferences",
+      "Logger"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/funfacts",
+    "fullDescription": "FunFacts is a Flutter learning project designed to practice core mobile development concepts including API integration, state management, and persistent storage. The application fetches random facts from an external API and displays them in a simple and responsive UI. It uses Dio for handling HTTP requests, Provider for state management, and Shared Preferences for storing user preferences locally. The project focuses on understanding Flutter architecture, managing asynchronous data flow, and building clean UI components.",
+    "challenges": [
+      "Handling asynchronous API requests and managing loading states.",
+      "Structuring Flutter state management using Provider.",
+      "Ensuring smooth UI updates when fetching remote data.",
+      "Persisting user preferences using Shared Preferences.",
+      "Building a clean and simple UI while learning Flutter fundamentals."
+    ],
+    "categoryIds": [
+      "mobile-flutter"
+    ],
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "funfacts",
+    "title": "FunFacts",
+    "description": "تطبيق Flutter يعرض حقائق عشوائية ممتعة، تم تطويره للتدريب على التعامل مع الـ APIs، إدارة الحالة، وبناء واجهات المستخدم.",
+    "fullDescription": "FunFacts هو مشروع تعليمي باستخدام Flutter يهدف إلى تطبيق مفاهيم تطوير الموبايل الأساسية مثل التكامل مع APIs، إدارة الحالة، والتخزين المحلي. يقوم التطبيق بجلب حقائق عشوائية من API خارجي وعرضها في واجهة بسيطة وسلسة. يستخدم Dio للتعامل مع طلبات HTTP، وProvider لإدارة الحالة، وShared Preferences لحفظ تفضيلات المستخدم محليًا. يركز المشروع على فهم بنية Flutter، إدارة البيانات غير المتزامنة، وبناء مكونات UI نظيفة.",
+    "challenges": [
+      "التعامل مع طلبات API غير المتزامنة وإدارة حالات التحميل.",
+      "تنظيم إدارة الحالة في Flutter باستخدام Provider.",
+      "ضمان تحديث الواجهة بشكل سلس عند جلب البيانات.",
+      "تخزين تفضيلات المستخدم باستخدام Shared Preferences.",
+      "بناء واجهة بسيطة ونظيفة أثناء تعلم أساسيات Flutter."
+    ]
+  }
+}

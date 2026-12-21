@@ -1,9 +1,12 @@
 import { useMemo, useState } from "react";
 import type { Project } from "../data/types";
 
-export const useProjectFilters = (projects: Project[]) => {
+export const useProjectFilters = (
+  projects: Project[],
+  initialCategoryId: string | null = null,
+) => {
   const [activeCategoryId, setActiveCategoryId] = useState<string | null>(
-    null,
+    initialCategoryId,
   );
   const [searchQuery, setSearchQuery] = useState("");
   const normalizedSearchQuery = searchQuery.trim().toLowerCase();
@@ -15,7 +18,7 @@ export const useProjectFilters = (projects: Project[]) => {
         )
       : normalizedSearchQuery
         ? projects
-        : projects.filter((project) => project.featured).slice(0, 5);
+        : projects.filter((project) => project.featured).slice(0, 6);
 
     if (!normalizedSearchQuery) {
       return baseProjects;

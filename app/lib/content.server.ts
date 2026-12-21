@@ -1,5 +1,9 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import {
+  manifestEntryToCardProject,
+  readProjectsManifest,
+} from "./projects-store.server";
 import type {
   AccordionItem,
   ContentBlock,
@@ -294,8 +298,17 @@ const normalizeSiteContent = (parsed: Partial<SiteContent>): SiteContent => ({
 export async function readSiteContent(
   locale: ContentLocale = "en",
 ): Promise<SiteContent> {
+  const manifest = await readProjectsManifest();
+  const cardProjects = manifest.map((entry) =>
+    manifestEntryToCardProject(entry, locale),
+  );
+
   if (locale === "en") {
-    return normalizeSiteContent(await readRawSiteContent("en"));
+    const normalized = normalizeSiteContent(await readRawSiteContent("en"));
+    return {
+      ...normalized,
+      projects: cardProjects.length > 0 ? cardProjects : normalized.projects,
+    };
   }
 
   const [englishRaw, localizedRaw] = await Promise.all([
@@ -307,7 +320,11 @@ export async function readSiteContent(
     englishRaw,
     localizedRaw,
   ) as Partial<SiteContent>;
-  return normalizeSiteContent(merged);
+  const normalized = normalizeSiteContent(merged);
+  return {
+    ...normalized,
+    projects: cardProjects.length > 0 ? cardProjects : normalized.projects,
+  };
 }
 
 export async function readAllSiteContentLocales(): Promise<

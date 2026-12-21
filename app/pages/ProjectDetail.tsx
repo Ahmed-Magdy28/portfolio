@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useParams } from "next/navigation";
 import { Link } from "../components/Link";
 import { motion, AnimatePresence } from "motion/react";
+import { ScrollProgress } from "../components/ScrollProgress";
 import { AdminSimpleEntityForm } from "../components/admin/AdminSimpleEntityForm";
 import { Section } from "../components/Section";
 import { Button } from "../components/Button";
@@ -13,26 +14,37 @@ import { useTranslation } from "../i18n/useTranslation";
 import { useRootData } from "../hooks/useRootData";
 import { PageSEO } from "../components/PageSEO";
 import { AdminSectionWrapper } from "../components/admin/AdminSectionWrapper";
+import type { Project } from "../data/types";
 import {
   ArrowLeft,
-  ExternalLink,
-  Github,
-  Code2,
-  Rocket,
-  Zap,
+  CheckCircle2,
   Monitor,
   Video,
   X,
+  Zap,
 } from "lucide-react";
 
-export const ProjectDetail = () => {
-  const { id } = useParams();
+interface ProjectDetailProps {
+  initialProjectByLocale?: { en: Project; ar: Project };
+  categorySlug?: string;
+  categoryName?: { en: string; ar: string };
+}
+
+export const ProjectDetail = ({
+  initialProjectByLocale,
+  categorySlug,
+  categoryName,
+}: ProjectDetailProps = {}) => {
+  const params = useParams();
+  const id = (params?.projectname ?? params?.id) as string | undefined;
   const { t, lang } = useTranslation();
   const { projects } = useSiteContent();
   const { isAdminAuthenticated } = useAdminSession();
   const [isFullscreen, setIsFullscreen] = useState(false);
   const rootData = useRootData();
-  const project = projects.find((p) => p.id === id);
+  const project = initialProjectByLocale
+    ? initialProjectByLocale[lang]
+    : projects.find((p) => p.id === id);
 
   if (!rootData) {
     throw new Error("Root data is not available.");
@@ -52,15 +64,20 @@ export const ProjectDetail = () => {
     );
   }
 
+  const activeCategorySlug = categorySlug || project.categoryIds?.[0] || "other";
+  const activeCategoryLabel = categoryName ? categoryName[lang] : activeCategorySlug;
+  const canonicalUrl = `${rootData.siteUrl}/projects/${activeCategorySlug}/${project.id}`;
   const seoTitle = `${project.title} | Project by Ahmed Magdy`;
   const seoDescription = project.description;
 
   return (
     <Section className="pt-24 pb-40 relative overflow-hidden bg-gray-50/30 dark:bg-black/20">
+      <ScrollProgress />
       <PageSEO
         title={seoTitle}
         description={seoDescription}
-        url={`${rootData.siteUrl}/projects/${id}`}
+        url={canonicalUrl}
+        canonical={canonicalUrl}
       />
 
       {/* Decorative Canvas */}
@@ -71,17 +88,29 @@ export const ProjectDetail = () => {
         animate={{ opacity: 1 }}
         className="max-w-6xl mx-auto px-6"
       >
-        <Link
-          to="/projects"
-          className="inline-flex items-center gap-3 text-muted-foreground hover:text-blue-600 transition-all mb-16 group"
-        >
-          <div className="w-10 h-10 rounded-full bg-white dark:bg-gray-950 border border-gray-100 dark:border-gray-800 flex items-center justify-center group-hover:scale-110 transition-transform shadow-sm">
-            <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1 rtl:group-hover:translate-x-1" />
-          </div>
-          <span className="text-[10px] font-black uppercase tracking-[0.2em]">
-            {t.projects.backToList}
-          </span>
-        </Link>
+        <div className="mb-12 flex flex-wrap items-center justify-between gap-4">
+          <Link
+            to={`/projects/${activeCategorySlug}`}
+            className="inline-flex items-center gap-3 text-muted-foreground hover:text-blue-600 transition-all group"
+          >
+            <div className="w-10 h-10 rounded-full bg-white dark:bg-gray-950 border border-gray-100 dark:border-gray-800 flex items-center justify-center group-hover:scale-110 transition-transform shadow-sm">
+              <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1 rtl:rotate-180 rtl:group-hover:translate-x-1" />
+            </div>
+            <span className="text-[10px] font-black uppercase tracking-[0.2em]">
+              {t.projects.backToList}
+            </span>
+          </Link>
+
+          <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-bold text-muted-foreground">
+            <Link to="/" className="hover:text-blue-600 transition-colors">{t.nav.home}</Link>
+            <span>/</span>
+            <Link to="/projects" className="hover:text-blue-600 transition-colors">{t.nav.projects}</Link>
+            <span>/</span>
+            <Link to={`/projects/${activeCategorySlug}`} className="hover:text-blue-600 transition-colors">{activeCategoryLabel}</Link>
+            <span>/</span>
+            <span className="text-foreground truncate max-w-[180px]">{project.title}</span>
+          </nav>
+        </div>
 
         {/* Hero Narrative */}
         <div className="mb-20">
@@ -182,6 +211,24 @@ export const ProjectDetail = () => {
             )}
 
             <div className="space-y-32">
+              {project.metrics && project.metrics.length > 0 && (
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                  {project.metrics.map((metric) => (
+                    <div
+                      key={metric.label}
+                      className="rounded-2xl border border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-950 p-5 shadow-sm"
+                    >
+                      <div className="text-[10px] font-black uppercase tracking-widest text-blue-600 dark:text-blue-400 mb-1">
+                        {metric.label}
+                      </div>
+                      <div className="text-lg font-black text-foreground">
+                        {metric.value}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              )}
+
               <div className="max-w-3xl">
                 <h2 className="text-2xl font-black tracking-tight mb-8 flex items-center gap-4">
                   <Monitor className="w-5 h-5 text-blue-500" />{" "}
@@ -193,6 +240,25 @@ export const ProjectDetail = () => {
                   </p>
                 </div>
               </div>
+
+              {project.highlights && project.highlights.length > 0 && (
+                <div className="max-w-3xl">
+                  <h2 className="text-2xl font-black tracking-tight mb-6">
+                    {lang === "en" ? "Architecture & Key Highlights" : "البنية الهندسية وأبرز المزايا"}
+                  </h2>
+                  <ul className="space-y-3">
+                    {project.highlights.map((item) => (
+                      <li
+                        key={item}
+                        className="flex items-start gap-3 rounded-2xl border border-gray-100 dark:border-gray-800 bg-white/80 dark:bg-gray-950/80 p-4 text-sm font-medium text-foreground"
+                      >
+                        <CheckCircle2 className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
 
               <div className="relative">
                 <div className="absolute -top-12 -left-12 text-[10vw] font-black text-gray-100 dark:text-gray-900 pointer-events-none select-none -z-10 uppercase">

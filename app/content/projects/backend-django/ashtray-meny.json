@@ -1,0 +1,43 @@
+{
+  "en": {
+    "id": "ashtray-meny",
+    "title": "Ashtry Meny",
+    "description": "End-to-end multi-vendor e-commerce marketplace featuring a cross-platform Flutter mobile application and a scalable Django REST Framework backend.",
+    "techStack": [
+      "Flutter",
+      "Dart",
+      "Django REST Framework",
+      "PostgreSQL",
+      "Docker",
+      "JWT Authentication",
+      "drf-spectacular",
+      "GitHub Actions"
+    ],
+    "liveUrl": "https://www.linkedin.com/posts/ahmedmagdy2849_django-flutter-docker-activity-7256912023278501888-eL9n",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/ashtray-meny",
+    "fullDescription": "Ashtray Meny is a fullstack e-commerce platform combining a Django REST Framework backend with a Flutter mobile application. The backend provides a scalable API for managing users, products, shops, categories, orders, and reviews, while the Flutter frontend delivers a responsive and smooth mobile experience. The system uses JWT-based authentication and role-based access control to support multiple user roles including admins, shop owners, and customers. On the mobile side, Provider is used for state management, Dio for API communication, and Shared Preferences for local persistence. The platform supports product browsing, filtering, order management, wishlist functionality, and a review system. It also includes Swagger API documentation using drf-spectacular. The project is containerized using Docker and integrates GitHub Actions for automated workflows, reflecting a production-oriented and DevOps-aware architecture.",
+    "challenges": [
+      "Developed an end-to-end multi-vendor marketplace featuring a cross-platform mobile application and a scalable Django REST backend.",
+      "Configured secure JWT authentication, vendor management, and isolated local development environments using Docker."
+    ],
+    "categoryIds": [
+      "backend-django",
+      "mobile-flutter"
+    ],
+    "featured": true,
+    "featuredPro": true,
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "ashtray-meny",
+    "title": "اشتري مني (Ashtry Meny)",
+    "description": "سوق تجارة إلكترونية متعدد التجار بتطبيق هاتف محمول متعدد المنصات (Flutter) وخلفية برمجية قابلة للتوسع باستخدام Django REST Framework و Docker.",
+    "fullDescription": "Ashtray Meny هو مشروع تجارة إلكترونية متكامل يجمع بين باك إند مبني باستخدام Django REST Framework وتطبيق موبايل مبني باستخدام Flutter. يوفر الباك إند API قابل للتوسع لإدارة المستخدمين، المنتجات، المتاجر، التصنيفات، الطلبات، والمراجعات، بينما يقدم تطبيق Flutter تجربة استخدام سلسة ومتجاوبة على الموبايل. يعتمد النظام على JWT Authentication مع نظام تحكم في الصلاحيات لدعم أدوار متعددة مثل الأدمن، أصحاب المتاجر، والعملاء. في جانب الموبايل، يتم استخدام Provider لإدارة الحالة، وDio للتعامل مع الـ API، وShared Preferences لتخزين البيانات محليًا. يدعم المشروع تصفح المنتجات، الفلترة، إدارة الطلبات، قائمة المفضلة، ونظام التقييمات. كما يحتوي على توثيق API باستخدام drf-spectacular. تم حاوية المشروع باستخدام Docker مع تكامل GitHub Actions لأتمتة العمليات، مما يعكس بنية احترافية جاهزة للإنتاج.",
+    "challenges": [
+      "تطوير سوق إلكتروني شامل متعدد التجار بتطبيق موبايل هجين وخلفية برمجية قابلة للتوسع بـ Django REST.",
+      "تهيئة توثيق آمن بـ JWT، وإدارة البائعين، وبيئات تطوير محلية معزولة باستخدام Docker."
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "en": {
+    "id": "simple-shell",
+    "title": "Simple Shell",
+    "description": "A basic UNIX-like shell implemented in C, supporting fundamental command execution such as cd and ls.",
+    "techStack": [
+      "C",
+      "Unix System Calls",
+      "Linux",
+      "Shell Scripting Concepts"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/simple_shell",
+    "fullDescription": "Simple Shell is a low-level systems programming project written in C that simulates basic behavior of a UNIX shell. It supports executing fundamental commands such as cd and ls by interacting directly with the operating system through system calls. The project was developed as a collaborative effort with a teammate, focusing on learning core concepts of process creation, command parsing, and terminal interaction. It provides hands-on experience with how shells work internally at a system level.",
+    "challenges": [
+      "Understanding UNIX process creation and execution using system calls.",
+      "Parsing user input and handling command arguments correctly.",
+      "Managing child processes and command execution flow.",
+      "Handling built-in commands like cd differently from external commands.",
+      "Collaborating effectively in a team environment on a systems-level project."
+    ],
+    "categoryIds": [
+      "systems-cshell"
+    ],
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "simple-shell",
+    "title": "Simple Shell",
+    "description": "محاكاة بسيطة لواجهة سطر أوامر شبيهة بـ UNIX تم تطويرها بلغة C، تدعم تنفيذ الأوامر الأساسية مثل cd و ls.",
+    "fullDescription": "Simple Shell هو مشروع برمجة أنظمة منخفضة المستوى مكتوب بلغة C يحاكي السلوك الأساسي لواجهة سطر أوامر UNIX. يدعم تنفيذ الأوامر الأساسية مثل cd و ls من خلال التفاعل المباشر مع نظام التشغيل باستخدام system calls. تم تطوير المشروع بشكل تعاوني مع زميل، مع التركيز على تعلم المفاييم الأساسية مثل إنشاء العمليات (process creation)، تحليل الأوامر (command parsing)، والتفاعل مع الطرفية (terminal interaction). يوفر المشروع خبرة عملية لفهم كيفية عمل أنظمة الشيل داخليًا على مستوى النظام.",
+    "challenges": [
+      "فهم إنشاء العمليات في UNIX وتنفيذها باستخدام system calls.",
+      "تحليل مدخلات المستخدم والتعامل مع وسائط الأوامر بشكل صحيح.",
+      "إدارة العمليات الفرعية وتسلسل تنفيذ الأوامر.",
+      "التعامل مع الأوامر المدمجة مثل cd بشكل مختلف عن الأوامر الخارجية.",
+      "التعاون بفعالية ضمن فريق في مشروع أنظمة منخفض المستوى."
+    ]
+  }
+}

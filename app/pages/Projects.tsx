@@ -1,4 +1,7 @@
+import { useState } from "react";
 import { motion } from "motion/react";
+import { Link } from "../components/Link";
+import { ScrollProgress } from "../components/ScrollProgress";
 import { AdminEntityCollectionEditor } from "../components/admin/AdminEntityCollectionEditor";
 import { AdminProjectCategoriesEditor } from "../components/admin/AdminProjectCategoriesEditor";
 import { PageAdminEditor } from "../components/admin/PageAdminEditor";
@@ -14,29 +17,52 @@ import { ProjectFilterBar } from "../components/ProjectFilterBar";
 import { ProjectCard } from "../components/ProjectCard";
 import { cn } from "../components/ui/utils";
 
-export const Projects = () => {
+interface ProjectsProps {
+  initialCategoryId?: string | null;
+}
+
+export const Projects = ({ initialCategoryId = null }: ProjectsProps) => {
   const { t, lang } = useTranslation();
   const { projects, projectCategories = [] } = useSiteContent();
   const { isAdminAuthenticated } = useAdminSession();
   const rootData = useRootData();
+  const [wpKindFilter, setWpKindFilter] = useState<"all" | "client" | "plugin">("all");
   const {
     activeCategoryId,
     displayedProjects,
     searchQuery,
-    setActiveCategoryId,
     setSearchQuery,
-  } = useProjectFilters(projects);
+  } = useProjectFilters(projects, initialCategoryId);
 
-  const seoTitle = `Portfolio Projects | Ahmed Magdy - Frontend Developer`;
+  const activeCategory = projectCategories.find((c) => c.id === activeCategoryId);
+  const categoryLabel = activeCategory
+    ? lang === "en"
+      ? activeCategory.nameEn
+      : activeCategory.nameAr
+    : null;
+
+  const filteredByKind =
+    activeCategoryId === "wordpress" && wpKindFilter !== "all"
+      ? displayedProjects.filter((p) => (p.kind ?? "client") === wpKindFilter)
+      : displayedProjects;
+
+  const seoTitle = categoryLabel
+    ? `${categoryLabel} Projects | Ahmed Magdy`
+    : `Portfolio Projects | Ahmed Magdy - Frontend Developer`;
   const seoDescription =
-    "Explore a showcase of web and mobile applications developed by Ahmed Magdy, featuring React, Next.js, Django, and Flutter projects.";
+    "Explore a showcase of web, mobile, and WordPress engineering projects developed by Ahmed Magdy.";
+  const canonicalUrl = activeCategoryId
+    ? `${rootData.siteUrl}/projects/${activeCategoryId}`
+    : `${rootData.siteUrl}/projects`;
 
   return (
     <Section className="pt-32 pb-40 relative">
+      <ScrollProgress />
       <PageSEO
         title={seoTitle}
         description={seoDescription}
-        url={`${rootData.siteUrl}/projects`}
+        url={canonicalUrl}
+        canonical={canonicalUrl}
       />
 
       <div className="absolute top-12 left-1/2 -translate-x-1/2 w-full max-w-7xl px-4 pointer-events-none opacity-[0.05] dark:opacity-[0.1] overflow-hidden select-none text-center">
@@ -50,6 +76,24 @@ export const Projects = () => {
         animate={{ opacity: 1 }}
         className="max-w-7xl mx-auto px-6 relative z-10"
       >
+        <nav aria-label="Breadcrumb" className="mb-8 flex items-center gap-2 text-xs font-bold text-muted-foreground">
+          <Link to="/" className="hover:text-blue-600 transition-colors">
+            {t.nav.home}
+          </Link>
+          <span>/</span>
+          {categoryLabel ? (
+            <>
+              <Link to="/projects" className="hover:text-blue-600 transition-colors">
+                {t.nav.projects}
+              </Link>
+              <span>/</span>
+              <span className="text-foreground">{categoryLabel}</span>
+            </>
+          ) : (
+            <span className="text-foreground">{t.nav.projects}</span>
+          )}
+        </nav>
+
         <div className="mb-24 flex flex-col md:flex-row md:items-end justify-between gap-12">
           <div className="max-w-2xl">
             <div className="flex flex-wrap items-center gap-3 mb-6">
@@ -89,20 +133,42 @@ export const Projects = () => {
             </div>
           </div>
 
-          <div className="md:mb-2">
+          <div className="md:mb-2 space-y-4">
             <ProjectFilterBar
               categories={projectCategories}
               activeCategoryId={activeCategoryId}
-              setActiveCategoryId={setActiveCategoryId}
               searchQuery={searchQuery}
               setSearchQuery={setSearchQuery}
               searchPlaceholder="Quick filter..."
               isAdmin={isAdminAuthenticated}
             />
+            {activeCategoryId === "wordpress" && (
+              <div className="flex flex-wrap justify-center gap-2 pt-2">
+                {[
+                  { id: "all", labelEn: "All WordPress", labelAr: "الكل" },
+                  { id: "plugin", labelEn: "Custom Plugins", labelAr: "إضافات مخصصة" },
+                  { id: "client", labelEn: "Client Portals", labelAr: "مواقع العملاء" },
+                ].map((tab) => (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    onClick={() => setWpKindFilter(tab.id as "all" | "client" | "plugin")}
+                    className={cn(
+                      "rounded-full px-3.5 py-1 text-[10px] font-black uppercase tracking-wider border transition-all",
+                      wpKindFilter === tab.id
+                        ? "border-indigo-600 bg-indigo-600 text-white"
+                        : "border-gray-200 dark:border-gray-800 text-muted-foreground hover:border-indigo-400",
+                    )}
+                  >
+                    {lang === "en" ? tab.labelEn : tab.labelAr}
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
         </div>
 
-        {displayedProjects.length === 0 ? (
+        {filteredByKind.length === 0 ? (
           <div className="py-20 text-center rounded-3xl border border-dashed border-gray-200 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-900/20">
             <p className="text-muted-foreground text-lg font-medium">
               {lang === "en"
@@ -112,7 +178,7 @@ export const Projects = () => {
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-            {displayedProjects.map((project, index) => (
+            {filteredByKind.map((project, index) => (
               <div
                 key={project.id}
                 className={cn(index % 2 === 1 ? "md:translate-y-20" : "")}
@@ -120,6 +186,7 @@ export const Projects = () => {
                 <ProjectCard
                   project={project}
                   index={index}
+                  categorySlug={activeCategoryId ?? project.categoryIds?.[0] ?? "other"}
                   liveLabel={t.projects.liveDemo}
                   sourceLabel={t.projects.sourceCode}
                 />

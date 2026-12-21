@@ -1,0 +1,43 @@
+{
+  "en": {
+    "id": "todoapp-flutter",
+    "title": "Todo App Flutter",
+    "description": "A Flutter-based task management application with persistent storage and utility integrations.",
+    "techStack": [
+      "Flutter",
+      "Dart",
+      "Shared Preferences",
+      "URL Launcher",
+      "Material Design Icons"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/todoapp_flutter",
+    "fullDescription": "Todo App Flutter is a simple task management application built to practice Flutter fundamentals including state management, local persistence, and UI development. The app allows users to create, update, and delete tasks while storing data locally using Shared Preferences. It also integrates URL Launcher for external actions and uses Material Design Icons for enhanced UI experience. The project focuses on building a clean and responsive interface while reinforcing core Flutter development concepts such as widget composition, state handling, and local data storage.",
+    "challenges": [
+      "Implementing persistent local storage using Shared Preferences.",
+      "Managing application state for task creation, updates, and deletion.",
+      "Ensuring UI consistency between saved and active task states.",
+      "Integrating external actions using URL Launcher.",
+      "Building a clean and intuitive UI with reusable Flutter widgets."
+    ],
+    "categoryIds": [
+      "mobile-flutter"
+    ],
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "todoapp-flutter",
+    "title": "تطبيق المهام (Todo App Flutter)",
+    "description": "تطبيق إدارة مهام مبني باستخدام Flutter مع دعم التخزين المحلي والتكامل مع أدوات خارجية.",
+    "fullDescription": "Todo App Flutter هو تطبيق بسيط لإدارة المهام تم تطويره بهدف ممارسة أساسيات Flutter مثل إدارة الحالة، التخزين المحلي، وبناء واجهات المستخدم. يتيح التطبيق للمستخدم إنشاء المهام وتعديلها وحذفها مع حفظ البيانات محليًا باستخدام Shared Preferences. كما يتكامل مع URL Launcher لتنفيذ عمليات خارجية، ويستخدم Material Design Icons لتحسين تجربة الواجهة. يركز المشروع على بناء واجهة نظيفة ومتجاوبة مع تعزيز مفاهيم Flutter الأساسية مثل تركيب الـ widgets، إدارة الحالة، والتخزين المحلي.",
+    "challenges": [
+      "تنفيذ التخزين المحلي الدائم باستخدام Shared Preferences.",
+      "إدارة حالة التطبيق لعمليات إنشاء وتعديل وحذف المهام.",
+      "الحفاظ على اتساق واجهة المستخدم بين المهام المحفوظة والنشطة.",
+      "دمج عمليات خارجية باستخدام URL Launcher.",
+      "بناء واجهة نظيفة وسهلة الاستخدام باستخدام Widgets قابلة لإعادة الاستخدام."
+    ]
+  }
+}

@@ -105,3 +105,52 @@ export async function verifyAdminCredentials(username: string, password: string)
   }
   return true;
 }
+
+/**
+ * Verifies same-origin for state-changing requests (CSRF defense-in-depth).
+ */
+export function verifySameOrigin(request: Request): boolean {
+  const origin = request.headers.get('origin');
+  const host = request.headers.get('host');
+  if (!origin || !host) {
+    // Allow non-browser or same-origin requests without an Origin header only when Fetch-Site is not cross-site
+    const fetchSite = request.headers.get('sec-fetch-site');
+    return fetchSite !== 'cross-site';
+  }
+  try {
+    const originUrl = new URL(origin);
+    return originUrl.host === host;
+  } catch {
+    return false;
+  }
+}
+
+const writeBuckets = new Map<string, { count: number; resetAt: number }>();
+
+/**
+ * Simple in-memory per-IP rate limiter for admin write/upload endpoints.
+ */
+export function checkAdminRateLimit(
+  request: Request,
+  bucket: string,
+  maxRequests = 60,
+  windowMs = 60_000,
+): number | null {
+  const forwarded = request.headers.get('x-forwarded-for');
+  const ip = forwarded ? forwarded.split(',')[0]?.trim() || 'unknown' : 'unknown';
+  const key = `${bucket}:${ip}`;
+  const now = Date.now();
+  const entry = writeBuckets.get(key);
+
+  if (!entry || now > entry.resetAt) {
+    writeBuckets.set(key, { count: 1, resetAt: now + windowMs });
+    return null;
+  }
+
+  if (entry.count >= maxRequests) {
+    return Math.ceil((entry.resetAt - now) / 1000);
+  }
+
+  entry.count += 1;
+  return null;
+}

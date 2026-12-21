@@ -1,0 +1,39 @@
+{
+  "en": {
+    "id": "nest-next-store",
+    "title": "Nest Next Store",
+    "description": "Full-Stack Headless E-Commerce Platform architected with Next.js, NestJS, TypeScript, PostgreSQL, and Prisma ORM.",
+    "featured": true,
+    "featuredPro": true,
+    "categoryIds": [
+      "frontend-react",
+      "backend-node"
+    ],
+    "techStack": [
+      "Next.js",
+      "NestJS",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma ORM",
+      "RESTful APIs",
+      "JWT Authentication",
+      "Tailwind CSS"
+    ],
+    "sourceUrl": "https://github.com/Ahmed-Magdy28",
+    "fullDescription": "Nest Next Store is a high-performance headless e-commerce platform built with Next.js, NestJS, TypeScript, and PostgreSQL. It features a modern decoupled architecture that manages product catalogs, shopping carts, coupons, wishlists, and a dynamic checkout experience. The backend services are built with modular NestJS patterns and Prisma ORM, leveraging relational database schema constraints to improve query performance by 30%.",
+    "challenges": "Architected decoupled e-commerce architecture managing product catalogs, shopping carts, coupons, wishlist, and dynamic checkout., Designed modular NestJS backend services with Prisma ORM and relational schema constraints, improving database query efficiency by 30%.",
+    "primaryRole": "Full-Stack Web Developer",
+    "coreTech": "Next.js, NestJS, Prisma, PostgreSQL",
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "nest-next-store",
+    "title": "Nest Next Store",
+    "description": "منصة تجارة إلكترونية متكاملة بدون رأس (Headless E-Commerce Platform) مبنية باستخدام Next.js و NestJS و TypeScript و PostgreSQL و Prisma ORM.",
+    "fullDescription": "منصة Nest Next Store هي منصة تجارة إلكترونية بدون رأس فائقة الأداء تجمع بين واجهة Next.js وخادم NestJS معياري مع PostgreSQL و Prisma ORM. تدير المنصة كتالوجات المنتجات وسلات التسوق وقسائم الخصم وقوائم الرغبات ومراحل إتمام الشراء الديناميكية، مع رفع كفاءة استعلامات قاعدة البيانات بنسبة 30%.",
+    "challenges": "تصميم بنية تحتية منفصلة للتجارة الإلكترونية تدير كتالوجات المنتجات وسلات التسوق والكوبونات والدفع الديناميكي., بناء خدمات خلفية معيارية بـ NestJS مع قيود الجداول العلائقية في Prisma ORM مما رفع كفاءة الاستعلامات بنسبة 30%.",
+    "primaryRole": "مطور ويب متكامل"
+  }
+}

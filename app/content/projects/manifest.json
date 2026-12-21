@@ -1,0 +1,806 @@
+[
+  {
+    "slug": "hasfound",
+    "primaryCategory": "wordpress",
+    "categoryIds": [
+      "wordpress"
+    ],
+    "kind": "client",
+    "status": "published",
+    "featured": true,
+    "featuredPro": false,
+    "titleEn": "HasFound — Al-Sharbately Charity Foundation",
+    "titleAr": "HasFound — مؤسسة الشربتلي الخيرية",
+    "summaryEn": "Ongoing editorial operations, structured news publishing, and content governance for Al-Sharbately Charity Foundation's bilingual WordPress portal.",
+    "summaryAr": "إدارة العمليات التحريرية المستمرة ونشر الأخبار والتحديثات وحوكمة المحتوى للبوابة الإلكترونية لمؤسسة الشربتلي الخيرية على ووردبريس.",
+    "techStack": [
+      "WordPress",
+      "PHP",
+      "Editorial Ops",
+      "Bilingual CMS",
+      "Accessibility"
+    ],
+    "icon": "🕌",
+    "liveUrl": "https://hasfound.org/",
+    "updatedAt": "2026-12-21T12:49:14.439Z"
+  },
+  {
+    "slug": "al-nahla-group",
+    "primaryCategory": "wordpress",
+    "categoryIds": [
+      "wordpress"
+    ],
+    "kind": "client",
+    "status": "published",
+    "featured": true,
+    "featuredPro": false,
+    "titleEn": "Al-Nahla Group — Real Estate & Projects Portal",
+    "titleAr": "النهلة جروب — بوابة المشاريع العقارية",
+    "summaryEn": "Project lifecycle content management and status taxonomy tracking newly launched, in-progress, and completed real estate developments.",
+    "summaryAr": "إدارة تحديثات دورة حياة المشاريع العقارية وتصنيفها بدقة بين المشاريع المطروحة حديثاً، وقيد التنفيذ، والمكتملة.",
+    "techStack": [
+      "WordPress",
+      "Project Taxonomy",
+      "Content Governance",
+      "Corporate CMS"
+    ],
+    "icon": "🏢",
+    "updatedAt": "2026-12-21T12:49:14.468Z"
+  },
+  {
+    "slug": "ahmed-elementor-addons",
+    "primaryCategory": "wordpress",
+    "categoryIds": [
+      "wordpress"
+    ],
+    "kind": "plugin",
+    "status": "published",
+    "featured": true,
+    "featuredPro": true,
+    "titleEn": "Ahmed Elementor Addons",
+    "titleAr": "Ahmed Elementor Addons — إضافة إليمينتور",
+    "summaryEn": "Modular, performance-first WordPress plugin extending Elementor Free with Pro-grade widgets, 25 conditional WooCommerce widgets, Motion Effects, Custom CSS, and XSS-hardened attributes.",
+    "summaryAr": "إضافة ووردبريس معيارية عالية الأداء توسّع Elementor Free بعناصر احترافية، و25 ودجت متجر WooCommerce شرطية، وتأثيرات حركة، وCSS مخصص، وسمات HTML محصّنة ضد XSS.",
+    "techStack": [
+      "PHP 8+ (strict_types)",
+      "WordPress Plugin API",
+      "Elementor Free",
+      "WooCommerce",
+      "Vanilla JS",
+      "RTL/LTR CSS",
+      "Python CI",
+      "GitHub Actions"
+    ],
+    "icon": "🧩",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/ahmed-elementor-addons",
+    "updatedAt": "2026-12-21T12:49:14.479Z"
+  },
+  {
+    "slug": "astra-elementor-hf",
+    "primaryCategory": "wordpress",
+    "categoryIds": [
+      "wordpress"
+    ],
+    "kind": "plugin",
+    "status": "published",
+    "featured": true,
+    "featuredPro": true,
+    "titleEn": "Astra Elementor Header & Footer",
+    "titleAr": "Astra Elementor Header & Footer — ربط أسترا بإليمينتور",
+    "summaryEn": "Lightweight OOP WordPress plugin integrating Elementor with Astra hooks (astra_header / astra_footer) with zero frontend database queries and hardened security.",
+    "summaryAr": "إضافة ووردبريس خفيفة ببنية OOP لربط قوالب Elementor بخطّافات قالب Astra مع صفر استعلامات قاعدة بيانات في الواجهة الأمامية وحماية أمنية متكاملة.",
+    "techStack": [
+      "PHP 8+ (OOP)",
+      "WordPress Hooks",
+      "Astra Theme",
+      "Elementor",
+      "wp_options Cache",
+      "Python Release",
+      "GitHub Actions"
+    ],
+    "icon": "⚡",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/astra-elementor-hf",
+    "updatedAt": "2026-12-21T12:49:14.480Z"
+  },
+  {
+    "slug": "salary-management",
+    "primaryCategory": "frontend-react",
+    "categoryIds": [
+      "frontend-react",
+      "backend-node"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": true,
+    "featuredPro": true,
+    "titleEn": "Salary Management",
+    "titleAr": "Salary Management",
+    "summaryEn": "High-performance HR salary management & compensation analytics platform built to manage 10,000+ employees across countries with sub-40ms API responses. Powered by a Turborepo + pnpm monorepo with Next.js, NestJS, Prisma, and PostgreSQL.",
+    "summaryAr": "منصة عالية الأداء لإدارة رواتب الموظفين وتحليلات التعويضات مصممة لإدارة أكثر من 10,000 موظف عبر عدة دول باستجابة API أقل من 40 مللي ثانية، مبنية بهيكلية Turborepo + pnpm مع Next.js و NestJS و Prisma و PostgreSQL.",
+    "techStack": [
+      "Next.js (App Router)",
+      "NestJS",
+      "TypeScript",
+      "PostgreSQL 16",
+      "Prisma",
+      "Turborepo",
+      "TanStack Query",
+      "Recharts",
+      "Tailwind CSS",
+      "Zod"
+    ],
+    "image": "/uploads/Salary Management.png",
+    "icon": "💰",
+    "liveUrl": "https://salary-management-orpin.vercel.app/",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/salary-management",
+    "updatedAt": "2026-12-21T12:49:14.436Z"
+  },
+  {
+    "slug": "management-platform",
+    "primaryCategory": "frontend-react",
+    "categoryIds": [
+      "frontend-react"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": true,
+    "featuredPro": true,
+    "titleEn": "Workforce Ultimate",
+    "titleAr": "Workforce Ultimate",
+    "summaryEn": "Modern, high-performance enterprise workforce, project management, and organizational collaboration platform inspired by Jira, ClickUp, and Linear. Built with Next.js 16 (Turbopack), React 19, and Supabase.",
+    "summaryAr": "منصة مؤسسية متقدمة وفائقة الأداء لإدارة القوى العاملة والمشاريع والتعاون الفوري مستوحاة من Jira و ClickUp و Linear. مبنية بأحدث تقنيات Next.js 16 (Turbopack) و React 19 و Supabase.",
+    "techStack": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "Tailwind CSS v4",
+      "TanStack Query v5",
+      "Redux Toolkit",
+      "PWA & Offline",
+      "Web Push API",
+      "i18n (RTL/LTR)",
+      "Zod"
+    ],
+    "image": "/uploads/49579fa619e80f8f8182bab018ec61d8.png",
+    "icon": "/uploads/f9c77da512d892f4c6836bf8bf501a00.png",
+    "liveUrl": "https://workforce-ultimate.vercel.app/",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/workforce-ultimate",
+    "updatedAt": "2026-12-21T12:49:14.437Z"
+  },
+  {
+    "slug": "alborg-diagnostics",
+    "primaryCategory": "wordpress",
+    "categoryIds": [
+      "wordpress"
+    ],
+    "kind": "client",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "AlBorg Diagnostics",
+    "titleAr": "مختبرات البرج للتشخيص (AlBorg Diagnostics)",
+    "summaryEn": "Multi-region web infrastructure administration, optimization, and localization for AlBorg Diagnostics across 6 GCC countries sustaining 99.8% uptime.",
+    "summaryAr": "إدارة وتحديث وتحسين البنية التحتية لمواقع مختبرات البرج للتشخيص عبر 6 دول خليجية مع ضمان وقت تشغيل 99.8% وتناسق المحتوى المحلي.",
+    "techStack": [
+      "WordPress",
+      "Web Infrastructure",
+      "Performance Optimization",
+      "Localization (i18n)",
+      "Multi-Region Hosting"
+    ],
+    "updatedAt": "2026-12-21T12:49:14.437Z"
+  },
+  {
+    "slug": "dahlan-law-firm",
+    "primaryCategory": "wordpress",
+    "categoryIds": [
+      "wordpress"
+    ],
+    "kind": "client",
+    "status": "published",
+    "featured": true,
+    "featuredPro": false,
+    "titleEn": "Dahlan Law Firm",
+    "titleAr": "مكتب دحلان للمحاماة",
+    "summaryEn": "Bilingual corporate website for a premier law and legal consultations firm in Saudi Arabia, engineered with custom responsive architecture and localized Arabic/English interfaces.",
+    "summaryAr": "موقع إلكتروني متكامل وثنائي اللغة لشركة محاماة واستشارات قانونية كبرى في المملكة العربية السعودية، مبني بتصميم متجاوب وواجهات عربية وإنجليزية مخصصة.",
+    "techStack": [
+      "WordPress",
+      "Astra Theme",
+      "Elementor Pro",
+      "Localization (i18n)",
+      "Performance Optimization",
+      "Responsive Design"
+    ],
+    "image": "/uploads/DahlanLaw.png",
+    "icon": "/uploads/DahlanLaw.png",
+    "liveUrl": "https://dahlanlaw.com/dhlan/",
+    "updatedAt": "2026-12-21T12:49:14.437Z"
+  },
+  {
+    "slug": "nest-next-store",
+    "primaryCategory": "frontend-react",
+    "categoryIds": [
+      "frontend-react",
+      "backend-node"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": true,
+    "featuredPro": true,
+    "titleEn": "Nest Next Store",
+    "titleAr": "Nest Next Store",
+    "summaryEn": "Full-Stack Headless E-Commerce Platform architected with Next.js, NestJS, TypeScript, PostgreSQL, and Prisma ORM.",
+    "summaryAr": "منصة تجارة إلكترونية متكاملة بدون رأس (Headless E-Commerce Platform) مبنية باستخدام Next.js و NestJS و TypeScript و PostgreSQL و Prisma ORM.",
+    "techStack": [
+      "Next.js",
+      "NestJS",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma ORM",
+      "RESTful APIs",
+      "JWT Authentication",
+      "Tailwind CSS"
+    ],
+    "sourceUrl": "https://github.com/Ahmed-Magdy28",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "task-management",
+    "primaryCategory": "frontend-react",
+    "categoryIds": [
+      "frontend-react"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": true,
+    "featuredPro": false,
+    "titleEn": "The Wild Oasis",
+    "titleAr": "The Wild Oasis",
+    "summaryEn": "A hotel operations dashboard for managing cabins, bookings, guests, check-ins, and daily business activity from one place.",
+    "summaryAr": "لوحة تحكم لإدارة عمليات فندق تتيح إدارة الكبائن والحجوزات والعملاء وعمليات تسجيل الدخول والخروج والأنشطة اليومية من مكان واحد.",
+    "techStack": [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "TanStack React Query",
+      "Supabase",
+      "styled-components",
+      "React Hook Form",
+      "React Router",
+      "Recharts",
+      "StyledComponents"
+    ],
+    "image": "/uploads/08eb160b89cb3638b3b17b5a0b9f33da.png",
+    "icon": "/uploads/124735e44f47c07547683d76b11d8d91.png",
+    "liveUrl": "https://the-wild-oasis-seven-lime.vercel.app/",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/the-wild-oasis",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "noto-cafe",
+    "primaryCategory": "wordpress",
+    "categoryIds": [
+      "wordpress"
+    ],
+    "kind": "client",
+    "status": "published",
+    "featured": true,
+    "featuredPro": false,
+    "titleEn": "Noto Cafe",
+    "titleAr": "Noto Cafe",
+    "summaryEn": "Custom responsive WordPress website developed from scratch for luxury dining client at Digitect, reducing page load times by 25%.",
+    "summaryAr": "موقع مخصص لمطعم فاخر تم تطويره من الصفر لشركة Digitect، مع تقليل زمن تحميل الصفحات بنسبة 25%.",
+    "techStack": [
+      "WordPress",
+      "Elementor Pro",
+      "Astra Theme"
+    ],
+    "image": "/uploads/b608a24a42ed4c3bb0f28dbe49a3de6b.png",
+    "icon": "https://noto-ksa.com/wp-content/uploads/2024/10/cropped-Logo-192x192.png",
+    "liveUrl": "https://noto-ksa.com/",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "manko-restaurant",
+    "primaryCategory": "wordpress",
+    "categoryIds": [
+      "wordpress"
+    ],
+    "kind": "client",
+    "status": "published",
+    "featured": true,
+    "featuredPro": false,
+    "titleEn": "Manko Restaurant",
+    "titleAr": "Manko Restaurant",
+    "summaryEn": "Custom responsive WordPress website developed from scratch for luxury dining client in KSA at Digitect, reducing page load times by 25%.",
+    "summaryAr": "موقع مخصص لمطعم فاخر في المملكة العربية السعودية تم تطويره من الصفر لشركة Digitect، مع تقليل وقت التحميل بنسبة 25%.",
+    "techStack": [
+      "WordPress",
+      "Elementor Pro"
+    ],
+    "image": "/uploads/0d4f47e97666a3d078a978d472508209.png",
+    "icon": "https://manko-ksa.com/wp-content/uploads/2025/06/logo.png",
+    "liveUrl": "https://manko-ksa.com/home-2025/",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "cafe-la-prousa",
+    "primaryCategory": "wordpress",
+    "categoryIds": [
+      "wordpress"
+    ],
+    "kind": "client",
+    "status": "published",
+    "featured": true,
+    "featuredPro": false,
+    "titleEn": "Café La Prousa",
+    "titleAr": "Café La Prousa",
+    "summaryEn": "Custom responsive WordPress website developed from scratch for luxury dining client at Digitect, reducing page load times by 25%.",
+    "summaryAr": "موقع مخصص لمطعم وكافيه فاخر تم تطويره من الصفر لشركة Digitect، مع تجربة مستخدم سريعة وخفض أوقات التحميل بنسبة 25%.",
+    "techStack": [
+      "WordPress",
+      "Elementor Pro"
+    ],
+    "image": "/uploads/916d65af1ab68ae139619e6524f66b77.png",
+    "icon": "https://cafelaperouse-ksa.com/wp-content/uploads/2024/10/cropped-apple-touch-icon-192x192.png",
+    "liveUrl": "https://cafelaperouse-ksa.com/",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "fast-react-pizza",
+    "primaryCategory": "frontend-react",
+    "categoryIds": [
+      "frontend-react"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "Fast React Pizza",
+    "titleAr": "Fast React Pizza",
+    "summaryEn": "A React-based pizza ordering application demonstrating routing, state management, and dynamic UI interactions.",
+    "summaryAr": "تطبيق طلب بيتزا مبني باستخدام React يوضح مفاهيم التوجيه (Routing)، إدارة الحالة، والتفاعلات الديناميكية لواجهة المستخدم.",
+    "techStack": [
+      "React",
+      "TypeScript",
+      "React Router",
+      "Redux"
+    ],
+    "image": "/uploads/fdbf5a672f87e126f1afb57f0c6b1934.png",
+    "liveUrl": "https://fast-react-pizza-orcin-kappa.vercel.app/",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/fast-react-pizza",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "qr-code-app",
+    "primaryCategory": "frontend-react",
+    "categoryIds": [
+      "frontend-react"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "QR Code Generator",
+    "titleAr": "مولّد رموز QR",
+    "summaryEn": "A customizable QR code generator with advanced styling options, built as a cross-platform web application.",
+    "summaryAr": "مولّد رموز QR قابل للتخصيص مع خيارات تصميم متقدمة، تم تطويره كتطبيق ويب يعمل عبر منصات متعددة.",
+    "techStack": [
+      "React 19",
+      "TypeScript",
+      "React Router",
+      "Tailwind CSS",
+      "Radix UI",
+      "React Hook Form",
+      "QR Code Styling",
+      "Recharts",
+      "Sonner"
+    ],
+    "image": "/uploads/264a2ac5df9e39610f86fb18ba622ee8.png",
+    "liveUrl": "https://qrcode-react-delta.vercel.app/",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/qrcode-react",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "popcorn-movies",
+    "primaryCategory": "frontend-react",
+    "categoryIds": [
+      "frontend-react"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "Popcorn Movies",
+    "titleAr": "أفلام Popcorn",
+    "summaryEn": "A movie search and watchlist application with API integration, rating system, and local storage persistence.",
+    "summaryAr": "تطبيق للبحث عن الأفلام وإنشاء قائمة مشاهدة مع تكامل API، نظام تقييم، وحفظ البيانات محليًا.",
+    "techStack": [
+      "React",
+      "React Router",
+      "OMDb API",
+      "LocalStorage"
+    ],
+    "image": "/uploads/67cf26073f0fdaaa294942ffb2aa938b.png",
+    "liveUrl": "https://popcorn-chi-six.vercel.app/",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/popcorn",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "ashtray-meny",
+    "primaryCategory": "backend-django",
+    "categoryIds": [
+      "backend-django",
+      "mobile-flutter"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": true,
+    "featuredPro": true,
+    "titleEn": "Ashtry Meny",
+    "titleAr": "اشتري مني (Ashtry Meny)",
+    "summaryEn": "End-to-end multi-vendor e-commerce marketplace featuring a cross-platform Flutter mobile application and a scalable Django REST Framework backend.",
+    "summaryAr": "سوق تجارة إلكترونية متعدد التجار بتطبيق هاتف محمول متعدد المنصات (Flutter) وخلفية برمجية قابلة للتوسع باستخدام Django REST Framework و Docker.",
+    "techStack": [
+      "Flutter",
+      "Dart",
+      "Django REST Framework",
+      "PostgreSQL",
+      "Docker",
+      "JWT Authentication",
+      "drf-spectacular",
+      "GitHub Actions"
+    ],
+    "liveUrl": "https://www.linkedin.com/posts/ahmedmagdy2849_django-flutter-docker-activity-7256912023278501888-eL9n",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/ashtray-meny",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "recipe-app-api",
+    "primaryCategory": "backend-django",
+    "categoryIds": [
+      "backend-django"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "Recipe App API",
+    "titleAr": "واجهة Recipes API",
+    "summaryEn": "A RESTful API for managing recipes, built with Django and Django REST Framework to practice backend development fundamentals.",
+    "summaryAr": "واجهة برمجية RESTful لإدارة الوصفات تم بناؤها باستخدام Django و Django REST Framework بهدف تعلم أساسيات تطوير الباك إند.",
+    "techStack": [
+      "Django",
+      "Django REST Framework",
+      "PostgreSQL",
+      "Python"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/recipe-app-api",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "securechat",
+    "primaryCategory": "mobile-flutter",
+    "categoryIds": [
+      "mobile-flutter"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "SecureChat",
+    "titleAr": "SecureChat",
+    "summaryEn": "A real-time chat application built with Flutter and Firebase, featuring authentication and persistent messaging.",
+    "summaryAr": "تطبيق دردشة فورية مبني باستخدام Flutter و Firebase مع دعم المصادقة وتخزين الرسائل بشكل مستمر.",
+    "techStack": [
+      "Flutter",
+      "Dart",
+      "Firebase Authentication",
+      "Cloud Firestore",
+      "Provider",
+      "Shared Preferences"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/securechat",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "funfacts",
+    "primaryCategory": "mobile-flutter",
+    "categoryIds": [
+      "mobile-flutter"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "FunFacts",
+    "titleAr": "FunFacts",
+    "summaryEn": "A Flutter application that displays random fun facts, built to practice API handling, state management, and UI development.",
+    "summaryAr": "تطبيق Flutter يعرض حقائق عشوائية ممتعة، تم تطويره للتدريب على التعامل مع الـ APIs، إدارة الحالة، وبناء واجهات المستخدم.",
+    "techStack": [
+      "Flutter",
+      "Dart",
+      "Dio",
+      "Provider",
+      "Shared Preferences",
+      "Logger"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/funfacts",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "bucketlist",
+    "primaryCategory": "mobile-flutter",
+    "categoryIds": [
+      "mobile-flutter"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "BucketList",
+    "titleAr": "قائمة الأهداف (BucketList)",
+    "summaryEn": "A Flutter application for managing personal goals and bucket list items, built to practice CRUD operations and API handling.",
+    "summaryAr": "تطبيق Flutter لإدارة الأهداف الشخصية وعناصر قائمة المهام المستقبلية، تم تطويره للتدرب على عمليات CRUD والتعامل مع الـ API.",
+    "techStack": [
+      "Flutter",
+      "Dart",
+      "Dio",
+      "Logger"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/bucketlist",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "todoapp-flutter",
+    "primaryCategory": "mobile-flutter",
+    "categoryIds": [
+      "mobile-flutter"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "Todo App Flutter",
+    "titleAr": "تطبيق المهام (Todo App Flutter)",
+    "summaryEn": "A Flutter-based task management application with persistent storage and utility integrations.",
+    "summaryAr": "تطبيق إدارة مهام مبني باستخدام Flutter مع دعم التخزين المحلي والتكامل مع أدوات خارجية.",
+    "techStack": [
+      "Flutter",
+      "Dart",
+      "Shared Preferences",
+      "URL Launcher",
+      "Material Design Icons"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/todoapp_flutter",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "billionaireapp",
+    "primaryCategory": "mobile-flutter",
+    "categoryIds": [
+      "mobile-flutter"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "Billionaire App",
+    "titleAr": "تطبيق Billionaire",
+    "summaryEn": "A Flutter learning application built to practice UI development and local state handling.",
+    "summaryAr": "تطبيق تعليمي باستخدام Flutter يهدف إلى التدريب على بناء واجهات المستخدم وإدارة الحالة المحلية.",
+    "techStack": [
+      "Flutter",
+      "Dart",
+      "Shared Preferences"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/billionaireapp",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "hello-flutter",
+    "primaryCategory": "mobile-flutter",
+    "categoryIds": [
+      "mobile-flutter"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "Hello Flutter",
+    "titleAr": "مرحبًا Flutter",
+    "summaryEn": "A beginner Flutter project created to learn basic widget structure and app setup.",
+    "summaryAr": "مشروع Flutter للمبتدئين تم إنشاؤه لتعلم هيكل الـ widgets الأساسي وإعداد التطبيق.",
+    "techStack": [
+      "Flutter",
+      "Dart"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/hello_flutter",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "airbnb-clone-v4",
+    "primaryCategory": "frontend-vanilla",
+    "categoryIds": [
+      "frontend-vanilla"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "AirBnB Clone v4",
+    "titleAr": "نسخة AirBnB (النسخة 4)",
+    "summaryEn": "A front-end clone of the AirBnB platform built using HTML, CSS, and JavaScript to practice UI development and DOM manipulation.",
+    "summaryAr": "نسخة واجهة أمامية من منصة AirBnB تم تطويرها باستخدام HTML و CSS و JavaScript بهدف التدريب على بناء واجهات المستخدم والتعامل مع DOM.",
+    "techStack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/AirBnB_clone_v4",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "simple-shell",
+    "primaryCategory": "systems-cshell",
+    "categoryIds": [
+      "systems-cshell"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "Simple Shell",
+    "titleAr": "Simple Shell",
+    "summaryEn": "A basic UNIX-like shell implemented in C, supporting fundamental command execution such as cd and ls.",
+    "summaryAr": "محاكاة بسيطة لواجهة سطر أوامر شبيهة بـ UNIX تم تطويرها بلغة C، تدعم تنفيذ الأوامر الأساسية مثل cd و ls.",
+    "techStack": [
+      "C",
+      "Unix System Calls",
+      "Linux",
+      "Shell Scripting Concepts"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/simple_shell",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "sorting-algorithms",
+    "primaryCategory": "systems-cshell",
+    "categoryIds": [
+      "systems-cshell"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "Sorting Algorithms (C)",
+    "titleAr": "خوارزميات الفرز (C)",
+    "summaryEn": "A C implementation of fundamental sorting algorithms built to understand algorithm design and time complexity analysis.",
+    "summaryAr": "تنفيذ بلغة C لخوارزميات الفرز الأساسية بهدف فهم تصميم الخوارزميات وتحليل التعقيد الزمني.",
+    "techStack": [
+      "C",
+      "Algorithms",
+      "Data Structures",
+      "Linux",
+      "Big-O Analysis"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/sorting_algorithms",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "binary-trees",
+    "primaryCategory": "systems-cshell",
+    "categoryIds": [
+      "systems-cshell"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "Binary Trees (C)",
+    "titleAr": "الأشجار الثنائية (C)",
+    "summaryEn": "A C implementation of binary tree data structures and fundamental operations such as traversal, insertion, and analysis.",
+    "summaryAr": "تنفيذ بلغة C لهياكل البيانات الخاصة بالأشجار الثنائية والعمليات الأساسية مثل التصفح (Traversal) والإدراج والتحليل.",
+    "techStack": [
+      "C",
+      "Data Structures",
+      "Algorithms",
+      "Binary Trees",
+      "Linux"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/binary_trees",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "printf-clone",
+    "primaryCategory": "systems-cshell",
+    "categoryIds": [
+      "systems-cshell"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "Custom Printf (C)",
+    "titleAr": "دالة Printf مخصصة (C)",
+    "summaryEn": "A reimplementation of the C printf function built in collaboration with a teammate to understand variadic functions and formatted output in C.",
+    "summaryAr": "إعادة تنفيذ دالة printf في لغة C بهدف فهم الدوال المتغيرة (Variadic Functions) وطباعة النصوص المنسقة.",
+    "techStack": [
+      "C",
+      "Unix System Calls",
+      "Variadic Functions",
+      "Memory Management",
+      "Linux"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/printf",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "project-1779135588992",
+    "primaryCategory": "frontend-vanilla",
+    "categoryIds": [
+      "frontend-vanilla"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "Forkify",
+    "titleAr": "Forkify",
+    "summaryEn": "A modern recipe application that allows users to search for over 1,000,000 recipes, view ingredients, adjust servings, and bookmark favorite recipes.",
+    "summaryAr": "تطبيق وصفات حديث يتيح للمستخدمين البحث بين أكثر من مليون وصفة، عرض المكونات، تعديل عدد الحصص، وحفظ الوصفات المفضلة.",
+    "techStack": [
+      "JavaScript (ES6+)",
+      "HTML",
+      "CSS",
+      "MVC Architecture",
+      "Parcel",
+      "LocalStorage"
+    ],
+    "image": "/uploads/5fac3af021e9b9b4934280555252172b.png",
+    "icon": "https://forkify-pearl.vercel.app/favicon.38ab3f7a.png",
+    "liveUrl": "https://forkify-pearl.vercel.app/",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/forkify",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  {
+    "slug": "project-1779138389822",
+    "primaryCategory": "frontend-vanilla",
+    "categoryIds": [
+      "frontend-vanilla"
+    ],
+    "kind": "app",
+    "status": "published",
+    "featured": false,
+    "featuredPro": false,
+    "titleEn": "Omnifood",
+    "titleAr": "Omnifood",
+    "summaryEn": "An AI-powered food subscription service that delivers healthy, personalized meals year-round based on user preferences and dietary needs.",
+    "summaryAr": "خدمة اشتراك طعام مدعومة بالذكاء الاصطناعي تقدم وجبات صحية مخصصة طوال أيام السنة بناءً على تفضيلاتك واحتياجاتك الغذائية.",
+    "techStack": [
+      "HTML5 (Semantic Structure)",
+      "CSS3 (Flexbox, CSS Grid, Custom Properties)",
+      "JavaScript (Vanilla JS)"
+    ],
+    "image": "/uploads/b71987c2304d76f8840323bbb2788bef.png",
+    "icon": "https://omnifood-gray-delta.vercel.app/img/favicon-64-64.png",
+    "liveUrl": "https://omnifood-gray-delta.vercel.app/",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/Omnifood",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  }
+]

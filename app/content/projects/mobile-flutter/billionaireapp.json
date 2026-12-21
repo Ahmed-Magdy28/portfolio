@@ -1,0 +1,41 @@
+{
+  "en": {
+    "id": "billionaireapp",
+    "title": "Billionaire App",
+    "description": "A Flutter learning application built to practice UI development and local state handling.",
+    "techStack": [
+      "Flutter",
+      "Dart",
+      "Shared Preferences"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/billionaireapp",
+    "fullDescription": "Billionaire App is a Flutter learning project created to practice core mobile development concepts such as UI building, state management, and local persistence. The application focuses on building interactive screens and managing simple user data using Shared Preferences. It helps reinforce Flutter fundamentals including widget composition, layout design, and basic state handling in a clean and structured way.",
+    "challenges": [
+      "Building responsive UI layouts using Flutter widgets.",
+      "Managing simple application state across screens.",
+      "Persisting user data locally using Shared Preferences.",
+      "Improving understanding of Flutter widget lifecycle and structure.",
+      "Practicing clean separation of UI and logic in a small project."
+    ],
+    "categoryIds": [
+      "mobile-flutter"
+    ],
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "billionaireapp",
+    "title": "تطبيق Billionaire",
+    "description": "تطبيق تعليمي باستخدام Flutter يهدف إلى التدريب على بناء واجهات المستخدم وإدارة الحالة المحلية.",
+    "fullDescription": "Billionaire App هو مشروع تعليمي باستخدام Flutter تم إنشاؤه للتدرب على مفاهيم تطوير الموبايل الأساسية مثل بناء واجهات المستخدم، إدارة الحالة، والتخزين المحلي. يركز التطبيق على إنشاء شاشات تفاعلية وإدارة بيانات مستخدم بسيطة باستخدام Shared Preferences. يساعد المشروع على تعزيز أساسيات Flutter مثل تركيب الـ widgets، تصميم التخطيطات (layouts)، وإدارة الحالة البسيطة بطريقة منظمة وواضحة.",
+    "challenges": [
+      "بناء واجهات مستخدم متجاوبة باستخدام Widgets في Flutter.",
+      "إدارة حالة بسيطة عبر عدة شاشات.",
+      "تخزين بيانات المستخدم محليًا باستخدام Shared Preferences.",
+      "فهم دورة حياة الـ widgets في Flutter بشكل أفضل.",
+      "تطبيق فصل واضح بين منطق التطبيق وواجهة المستخدم."
+    ]
+  }
+}

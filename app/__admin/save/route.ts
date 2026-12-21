@@ -1,13 +1,32 @@
 import { NextResponse } from "next/server";
-import { isAuthenticatedAdmin } from "../../lib/admin-auth.server";
+import {
+  checkAdminRateLimit,
+  isAuthenticatedAdmin,
+  verifySameOrigin,
+} from "../../lib/admin-auth.server";
 import { readSiteContent, writeSiteContent, type ContentLocale } from "../../lib/content.server";
 import { readAllLocales, writeLocale } from "../../lib/translations.server";
+import {
+  getPrimaryCategory,
+  readScopedProjectRecord,
+  upsertScopedProject,
+} from "../../lib/projects-store.server";
 import type { Locale } from "../../i18n/translations";
 
 const parsePayload = (value: FormDataEntryValue | null) =>
   JSON.parse(String(value ?? "null"));
 
 export async function POST(request: Request) {
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ error: "Invalid request origin" }, { status: 403 });
+  }
+  const retryAfter = checkAdminRateLimit(request, "admin-save", 60, 60_000);
+  if (retryAfter !== null) {
+    return NextResponse.json(
+      { error: "Rate limit exceeded" },
+      { status: 429, headers: { "Retry-After": String(retryAfter) } },
+    );
+  }
   const authenticated = await isAuthenticatedAdmin(request);
   if (!authenticated) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
@@ -54,15 +73,21 @@ export async function POST(request: Request) {
       const content = await readSiteContent(locale);
 
       if (collection === "projects") {
-        await writeSiteContent(
-          {
-            ...content,
-            projects: content.projects.map((item) =>
-              item.id === itemId ? payload : item,
-            ),
-          },
-          locale,
-        );
+        const primaryCat = getPrimaryCategory(payload?.categoryIds);
+        const existing = await readScopedProjectRecord(primaryCat, itemId);
+        const mergedRecord = existing
+          ? {
+              en: locale === "en" ? payload : existing.en,
+              ar: locale === "ar" ? { ...existing.ar, ...payload } : existing.ar,
+            }
+          : locale === "en"
+            ? { en: payload }
+            : { en: payload, ar: payload };
+
+        await upsertScopedProject(mergedRecord, {
+          previousCategory: primaryCat,
+          previousSlug: itemId,
+        });
         return NextResponse.json({ success: `Project updated for ${locale}.` });
       }
 

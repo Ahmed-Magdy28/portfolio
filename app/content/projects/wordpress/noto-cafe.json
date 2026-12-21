@@ -1,0 +1,41 @@
+{
+  "en": {
+    "id": "noto-cafe",
+    "title": "Noto Cafe",
+    "featured": true,
+    "description": "Custom responsive WordPress website developed from scratch for luxury dining client at Digitect, reducing page load times by 25%.",
+    "techStack": [
+      "WordPress",
+      "Elementor Pro",
+      "Astra Theme"
+    ],
+    "liveUrl": "https://noto-ksa.com/",
+    "fullDescription": "Noto Cafe is a modern restaurant website built using WordPress, Elementor Pro, and Astra theme. The project focuses on delivering a clean, premium user experience that reflects the brand identity of a high-end restaurant. The UI/UX design was translated into a responsive and pixel-accurate layout, ensuring consistency across all devices. The website is optimized for performance, fast loading, and smooth navigation, providing customers with an intuitive browsing experience.",
+    "challenges": [
+      "Translating high-end UI/UX designs into pixel-perfect Elementor layouts.",
+      "Maintaining performance while using visual builders like Elementor.",
+      "Ensuring responsive behavior across a wide range of devices and screen sizes.",
+      "Balancing design flexibility with WordPress theme constraints."
+    ],
+    "icon": "https://noto-ksa.com/wp-content/uploads/2024/10/cropped-Logo-192x192.png",
+    "image": "/uploads/b608a24a42ed4c3bb0f28dbe49a3de6b.png",
+    "categoryIds": [
+      "wordpress"
+    ],
+    "kind": "client",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "noto-cafe",
+    "title": "Noto Cafe",
+    "description": "موقع مخصص لمطعم فاخر تم تطويره من الصفر لشركة Digitect، مع تقليل زمن تحميل الصفحات بنسبة 25%.",
+    "fullDescription": "Noto Cafe هو موقع مطعم حديث تم بناؤه باستخدام WordPress و Elementor Pro وقالب Astra. يركز المشروع على تقديم تجربة مستخدم نظيفة ومميزة تعكس هوية علامة تجارية لمطعم فاخر. تم تحويل تصميم UI/UX إلى واجهة متجاوبة ودقيقة على مستوى البكسل لضمان الاتساق عبر جميع الأجهزة. كما تم تحسين الموقع من حيث الأداء وسرعة التحميل وسهولة التنقل، مما يوفر تجربة تصفح سلسة وبديهية للعملاء.",
+    "challenges": [
+      "تحويل تصميمات UI/UX عالية المستوى إلى صفحات دقيقة باستخدام Elementor.",
+      "الحفاظ على الأداء أثناء استخدام أدوات البناء المرئية مثل Elementor.",
+      "ضمان التوافق والاستجابة عبر مختلف الأجهزة وأحجام الشاشات.",
+      "الموازنة بين مرونة التصميم وقيود قوالب WordPress."
+    ]
+  }
+}

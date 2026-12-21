@@ -1,0 +1,43 @@
+{
+  "en": {
+    "id": "popcorn-movies",
+    "title": "Popcorn Movies",
+    "description": "A movie search and watchlist application with API integration, rating system, and local storage persistence.",
+    "techStack": [
+      "React",
+      "React Router",
+      "OMDb API",
+      "LocalStorage"
+    ],
+    "liveUrl": "https://popcorn-chi-six.vercel.app/",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/popcorn",
+    "fullDescription": "Popcorn Movies is a React-based application built to practice API integration, state management, and data persistence. The app allows users to search for movies and series using the OMDb API, view details, and manage a personalized watchlist. Users can mark items as watched, rate them, and store their selections using localStorage, ensuring data persists across sessions. The project focuses on building interactive UI components, handling asynchronous API requests, and managing user-driven data flows in a clean and structured way.",
+    "challenges": [
+      "Handling asynchronous API requests and managing loading and error states.",
+      "Designing a smooth user experience for searching and selecting movies.",
+      "Persisting user data using localStorage without breaking state consistency.",
+      "Managing component state for ratings, watched list, and selections.",
+      "Ensuring responsive UI updates when interacting with external API data."
+    ],
+    "categoryIds": [
+      "frontend-react"
+    ],
+    "image": "/uploads/67cf26073f0fdaaa294942ffb2aa938b.png",
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "popcorn-movies",
+    "title": "أفلام Popcorn",
+    "description": "تطبيق للبحث عن الأفلام وإنشاء قائمة مشاهدة مع تكامل API، نظام تقييم، وحفظ البيانات محليًا.",
+    "fullDescription": "Popcorn Movies هو تطبيق مبني باستخدام React يهدف إلى تدريب مهارات تكامل الـ API، إدارة الحالة، وتخزين البيانات محليًا. يتيح التطبيق للمستخدمين البحث عن الأفلام والمسلسلات باستخدام OMDb API، عرض التفاصيل، وإدارة قائمة مشاهدة شخصية. يمكن للمستخدم تحديد العناصر التي تمت مشاهدتها، تقييمها، وحفظها باستخدام localStorage لضمان استمرار البيانات بين الجلسات. يركز المشروع على بناء واجهات تفاعلية، التعامل مع الطلبات غير المتزامنة، وإدارة تدفق البيانات الخاصة بالمستخدم بطريقة منظمة وواضحة.",
+    "challenges": [
+      "التعامل مع طلبات API غير المتزامنة وإدارة حالات التحميل والأخطاء.",
+      "تصميم تجربة مستخدم سلسة للبحث عن الأفلام واختيارها.",
+      "حفظ بيانات المستخدم باستخدام localStorage مع الحفاظ على اتساق الحالة.",
+      "إدارة حالة المكونات مثل التقييمات وقائمة المشاهدة والعناصر المختارة.",
+      "ضمان تحديث الواجهة بشكل سلس عند التفاعل مع بيانات API الخارجية."
+    ]
+  }
+}

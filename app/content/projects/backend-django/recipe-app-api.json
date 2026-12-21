@@ -1,0 +1,42 @@
+{
+  "en": {
+    "id": "recipe-app-api",
+    "title": "Recipe App API",
+    "description": "A RESTful API for managing recipes, built with Django and Django REST Framework to practice backend development fundamentals.",
+    "techStack": [
+      "Django",
+      "Django REST Framework",
+      "PostgreSQL",
+      "Python"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/recipe-app-api",
+    "fullDescription": "Recipe App API is a backend project built while learning Django and Django REST Framework, focusing on core backend development concepts. The API provides endpoints for managing recipes, including creating, updating, retrieving, and deleting data. It demonstrates the implementation of RESTful principles, database modeling, and API structure using Django. PostgreSQL is used as the database, and the project emphasizes clean code organization, serializers, and view logic. This project serves as a foundation for understanding how to build scalable backend services and APIs.",
+    "challenges": [
+      "Understanding Django project structure and application separation.",
+      "Designing database models and relationships for recipe data.",
+      "Implementing RESTful endpoints using Django REST Framework.",
+      "Handling serialization and validation of incoming data.",
+      "Connecting the backend with PostgreSQL and managing migrations."
+    ],
+    "categoryIds": [
+      "backend-django"
+    ],
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "recipe-app-api",
+    "title": "واجهة Recipes API",
+    "description": "واجهة برمجية RESTful لإدارة الوصفات تم بناؤها باستخدام Django و Django REST Framework بهدف تعلم أساسيات تطوير الباك إند.",
+    "fullDescription": "Recipe App API هو مشروع باك إند تم تطويره أثناء تعلم Django و Django REST Framework مع التركيز على مفاهيم تطوير الخلفية الأساسية. يوفر الـ API نقاط نهاية (Endpoints) لإدارة الوصفات مثل إنشاء، تعديل، عرض، وحذف البيانات. يوضح المشروع تطبيق مبادئ RESTful، تصميم قواعد البيانات، وبنية الـ API باستخدام Django. يتم استخدام PostgreSQL كقاعدة بيانات، مع التركيز على تنظيم الكود، serializers، ومنطق الـ views. هذا المشروع يمثل أساسًا لفهم كيفية بناء خدمات API قابلة للتوسع.",
+    "challenges": [
+      "فهم هيكل مشروع Django وتقسيم التطبيقات بشكل صحيح.",
+      "تصميم نماذج قاعدة البيانات والعلاقات الخاصة بالوصفات.",
+      "تنفيذ RESTful endpoints باستخدام Django REST Framework.",
+      "التعامل مع الـ serialization والتحقق من صحة البيانات.",
+      "ربط الباك إند مع PostgreSQL وإدارة migrations."
+    ]
+  }
+}

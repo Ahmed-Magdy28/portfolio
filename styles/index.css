@@ -16,3 +16,21 @@
     animation: heartbeat 2s ease-in-out infinite;
   }
 }
+
+/* Accessible keyboard focus indicator across interactive elements */
+@layer base {
+  :focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-heartbeat,
+  .animate-pulse {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto !important;
+  }
+}

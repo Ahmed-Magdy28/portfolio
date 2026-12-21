@@ -1,0 +1,42 @@
+{
+  "en": {
+    "id": "bucketlist",
+    "title": "BucketList",
+    "description": "A Flutter application for managing personal goals and bucket list items, built to practice CRUD operations and API handling.",
+    "techStack": [
+      "Flutter",
+      "Dart",
+      "Dio",
+      "Logger"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/bucketlist",
+    "fullDescription": "BucketList is a Flutter learning project designed to practice core mobile development concepts such as CRUD operations, API communication, and basic state handling. The application allows users to create, view, update, and delete bucket list items, helping reinforce understanding of data flow in Flutter applications. Dio is used for handling HTTP requests, and the project focuses on building clean UI components and managing application state effectively while keeping the architecture simple and maintainable.",
+    "challenges": [
+      "Implementing full CRUD operations in a Flutter application.",
+      "Handling API requests and managing asynchronous data flow.",
+      "Maintaining UI state consistency during create, update, and delete actions.",
+      "Structuring a simple but scalable Flutter project architecture.",
+      "Improving understanding of client-server communication basics."
+    ],
+    "categoryIds": [
+      "mobile-flutter"
+    ],
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "bucketlist",
+    "title": "قائمة الأهداف (BucketList)",
+    "description": "تطبيق Flutter لإدارة الأهداف الشخصية وعناصر قائمة المهام المستقبلية، تم تطويره للتدرب على عمليات CRUD والتعامل مع الـ API.",
+    "fullDescription": "BucketList هو مشروع تعليمي باستخدام Flutter يهدف إلى ممارسة مفاهيم تطوير الموبايل الأساسية مثل عمليات CRUD، التواصل مع الـ API، وإدارة الحالة البسيطة. يتيح التطبيق للمستخدمين إنشاء، عرض، تعديل، وحذف عناصر قائمة الأهداف، مما يساعد على فهم تدفق البيانات داخل تطبيقات Flutter. يتم استخدام Dio للتعامل مع طلبات HTTP، ويركز المشروع على بناء واجهات نظيفة وإدارة حالة التطبيق بشكل فعال مع الحفاظ على بنية بسيطة وقابلة للصيانة.",
+    "challenges": [
+      "تنفيذ عمليات CRUD كاملة داخل تطبيق Flutter.",
+      "التعامل مع طلبات API وإدارة التدفق غير المتزامن للبيانات.",
+      "الحفاظ على اتساق واجهة المستخدم أثناء عمليات الإضافة والتعديل والحذف.",
+      "تنظيم بنية مشروع Flutter بشكل بسيط وقابل للتوسع.",
+      "تحسين فهم أساسيات التواصل بين العميل والخادم."
+    ]
+  }
+}

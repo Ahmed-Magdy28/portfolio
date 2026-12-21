@@ -1,0 +1,48 @@
+{
+  "en": {
+    "id": "qr-code-app",
+    "title": "QR Code Generator",
+    "description": "A customizable QR code generator with advanced styling options, built as a cross-platform web application.",
+    "techStack": [
+      "React 19",
+      "TypeScript",
+      "React Router",
+      "Tailwind CSS",
+      "Radix UI",
+      "React Hook Form",
+      "QR Code Styling",
+      "Recharts",
+      "Sonner"
+    ],
+    "liveUrl": "https://qrcode-react-delta.vercel.app/",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/qrcode-react",
+    "fullDescription": "QR Code Generator is a modern web application that allows users to create fully customizable QR codes with advanced styling and configuration options. Users can modify colors, shapes, patterns, and embedded elements to generate visually unique QR codes tailored to their needs. The application is built using React 19 and TypeScript, with a strong focus on UI/UX and component reusability. It leverages Tailwind CSS and Radix UI for building accessible and flexible interfaces, and React Hook Form for handling complex form interactions. The app is designed to run seamlessly across web platforms including Windows and Linux, providing a consistent cross-platform experience. Additional UI enhancements such as charts, notifications, and responsive layouts ensure a smooth and interactive user journey.",
+    "challenges": [
+      "Building a highly dynamic form system to support multiple QR customization options.",
+      "Managing complex UI states while keeping the interface responsive and intuitive.",
+      "Integrating QR generation libraries with custom styling controls.",
+      "Ensuring cross-platform compatibility across different operating systems and browsers.",
+      "Maintaining clean and scalable component structure with many interactive UI elements."
+    ],
+    "image": "/uploads/264a2ac5df9e39610f86fb18ba622ee8.png",
+    "categoryIds": [
+      "frontend-react"
+    ],
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "qr-code-app",
+    "title": "مولّد رموز QR",
+    "description": "مولّد رموز QR قابل للتخصيص مع خيارات تصميم متقدمة، تم تطويره كتطبيق ويب يعمل عبر منصات متعددة.",
+    "fullDescription": "QR Code Generator هو تطبيق ويب حديث يتيح للمستخدمين إنشاء رموز QR قابلة للتخصيص بالكامل مع خيارات متقدمة للتصميم والإعدادات. يمكن للمستخدم تعديل الألوان والأشكال والأنماط والعناصر المدمجة لإنشاء رموز QR فريدة تناسب احتياجاته. تم بناء التطبيق باستخدام React 19 و TypeScript مع تركيز قوي على تجربة المستخدم وإعادة استخدام المكونات. يعتمد على Tailwind CSS و Radix UI لإنشاء واجهات مرنة وسهلة الوصول، بالإضافة إلى React Hook Form للتعامل مع النماذج المعقدة. تم تصميم التطبيق ليعمل بسلاسة على مختلف المنصات مثل Windows و Linux، مع توفير تجربة متسقة عبر الأنظمة. كما تم إضافة تحسينات واجهة مثل الرسوم البيانية والإشعارات والتصميم المتجاوب لتقديم تجربة استخدام سلسة وتفاعلية.",
+    "challenges": [
+      "بناء نظام نماذج ديناميكي لدعم خيارات تخصيص متعددة لرموز QR.",
+      "إدارة حالات واجهة معقدة مع الحفاظ على تجربة مستخدم سلسة وسريعة الاستجابة.",
+      "دمج مكتبات توليد QR مع نظام تخصيص تصميم مرن.",
+      "ضمان التوافق بين مختلف أنظمة التشغيل والمتصفحات.",
+      "الحفاظ على بنية مكونات نظيفة وقابلة للتوسع مع واجهات تفاعلية متعددة."
+    ]
+  }
+}

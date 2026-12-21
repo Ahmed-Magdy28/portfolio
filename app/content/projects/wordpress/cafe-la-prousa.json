@@ -1,0 +1,40 @@
+{
+  "en": {
+    "id": "cafe-la-prousa",
+    "title": "Café La Prousa",
+    "featured": true,
+    "description": "Custom responsive WordPress website developed from scratch for luxury dining client at Digitect, reducing page load times by 25%.",
+    "techStack": [
+      "WordPress",
+      "Elementor Pro"
+    ],
+    "liveUrl": "https://cafelaperouse-ksa.com/",
+    "fullDescription": "Café La Prousa is a customer-facing restaurant website built using WordPress and Elementor Pro. The project focuses on delivering a smooth and fast user experience with clean UI and responsive design. The website ensures fast load times and consistent behavior across modern browsers, providing users with an intuitive and reliable browsing experience.",
+    "challenges": [
+      "Achieving fast load times with Elementor-based layouts.",
+      "Ensuring cross-browser compatibility and consistency.",
+      "Maintaining responsive design across all screen sizes.",
+      "Deploying and maintaining a stable production website."
+    ],
+    "image": "/uploads/916d65af1ab68ae139619e6524f66b77.png",
+    "icon": "https://cafelaperouse-ksa.com/wp-content/uploads/2024/10/cropped-apple-touch-icon-192x192.png",
+    "categoryIds": [
+      "wordpress"
+    ],
+    "kind": "client",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "cafe-la-prousa",
+    "title": "Café La Prousa",
+    "description": "موقع مخصص لمطعم وكافيه فاخر تم تطويره من الصفر لشركة Digitect، مع تجربة مستخدم سريعة وخفض أوقات التحميل بنسبة 25%.",
+    "fullDescription": "Café La Prousa هو موقع مطعم موجه للعملاء تم تطويره باستخدام WordPress و Elementor Pro. يركز المشروع على تقديم تجربة مستخدم سريعة وسلسة من خلال واجهة نظيفة وتصميم متجاوب. يضمن الموقع سرعة تحميل عالية وأداء مستقر عبر المتصفحات الحديثة، مما يوفر تجربة تصفح بديهية وموثوقة للمستخدمين.",
+    "challenges": [
+      "تحقيق سرعة تحميل عالية باستخدام تصميمات مبنية على Elementor.",
+      "ضمان التوافق والثبات عبر مختلف المتصفحات.",
+      "الحفاظ على تصميم متجاوب عبر جميع أحجام الشاشات.",
+      "نشر وصيانة موقع مستقر وجاهز للإنتاج."
+    ]
+  }
+}

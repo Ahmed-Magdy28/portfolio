@@ -1,0 +1,44 @@
+{
+  "en": {
+    "id": "securechat",
+    "title": "SecureChat",
+    "description": "A real-time chat application built with Flutter and Firebase, featuring authentication and persistent messaging.",
+    "techStack": [
+      "Flutter",
+      "Dart",
+      "Firebase Authentication",
+      "Cloud Firestore",
+      "Provider",
+      "Shared Preferences"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/securechat",
+    "fullDescription": "SecureChat is a real-time chat application built using Flutter and Firebase services. It enables users to register, authenticate, and exchange messages instantly through a responsive mobile interface. The app uses Firebase Authentication for secure user login and Cloud Firestore for real-time data synchronization, allowing messages to be sent and received instantly. Provider is used for state management, while Shared Preferences is utilized for local data persistence. The project focuses on building a smooth messaging experience with clean UI design, efficient state handling, and scalable real-time communication architecture.",
+    "challenges": [
+      "Implementing real-time messaging using Cloud Firestore.",
+      "Managing authentication flows securely with Firebase Authentication.",
+      "Handling state management efficiently using Provider.",
+      "Ensuring message synchronization across users without delays.",
+      "Maintaining performance and responsiveness in a real-time chat environment."
+    ],
+    "categoryIds": [
+      "mobile-flutter"
+    ],
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "securechat",
+    "title": "SecureChat",
+    "description": "تطبيق دردشة فورية مبني باستخدام Flutter و Firebase مع دعم المصادقة وتخزين الرسائل بشكل مستمر.",
+    "fullDescription": "SecureChat هو تطبيق دردشة فورية تم تطويره باستخدام Flutter وخدمات Firebase. يتيح للمستخدمين التسجيل، تسجيل الدخول، وتبادل الرسائل بشكل فوري عبر واجهة موبايل سلسة. يستخدم التطبيق Firebase Authentication لتأمين عملية تسجيل الدخول، وCloud Firestore لمزامنة الرسائل بشكل لحظي بين المستخدمين. يتم استخدام Provider لإدارة الحالة، بينما يتم استخدام Shared Preferences لتخزين البيانات محليًا. يركز المشروع على بناء تجربة مراسلة سلسة مع واجهة نظيفة، إدارة فعالة للحالة، وبنية قابلة للتوسع للتواصل الفوري.",
+    "challenges": [
+      "تنفيذ نظام رسائل فورية باستخدام Cloud Firestore.",
+      "إدارة عمليات المصادقة بشكل آمن باستخدام Firebase Authentication.",
+      "التعامل مع إدارة الحالة بكفاءة باستخدام Provider.",
+      "ضمان مزامنة الرسائل بين المستخدمين بدون تأخير.",
+      "الحفاظ على الأداء وسلاسة الاستخدام في بيئة دردشة فورية."
+    ]
+  }
+}

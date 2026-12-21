@@ -1,8 +1,22 @@
 import { NextResponse } from "next/server";
-import { isAuthenticatedAdmin } from "../../lib/admin-auth.server";
+import {
+  checkAdminRateLimit,
+  isAuthenticatedAdmin,
+  verifySameOrigin,
+} from "../../lib/admin-auth.server";
 import { uploadImage } from "../../lib/upload.server";
 
 export async function POST(request: Request) {
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ error: "Invalid request origin" }, { status: 403 });
+  }
+  const retryAfter = checkAdminRateLimit(request, "admin-upload", 20, 60_000);
+  if (retryAfter !== null) {
+    return NextResponse.json(
+      { error: "Upload rate limit exceeded" },
+      { status: 429, headers: { "Retry-After": String(retryAfter) } },
+    );
+  }
   const authenticated = await isAuthenticatedAdmin(request);
   if (!authenticated) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });

@@ -1,0 +1,43 @@
+{
+  "en": {
+    "id": "binary-trees",
+    "title": "Binary Trees (C)",
+    "description": "A C implementation of binary tree data structures and fundamental operations such as traversal, insertion, and analysis.",
+    "techStack": [
+      "C",
+      "Data Structures",
+      "Algorithms",
+      "Binary Trees",
+      "Linux"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/binary_trees",
+    "fullDescription": "Binary Trees is a low-level data structures project written in C focused on implementing and understanding binary tree concepts. It includes building and manipulating binary tree nodes, performing different traversal methods (pre-order, in-order, post-order), and implementing core tree operations such as height calculation, size computation, and node relationships. The project strengthens understanding of recursive problem solving, memory management, and fundamental computer science data structures.",
+    "challenges": [
+      "Implementing recursive tree traversal algorithms in C.",
+      "Managing dynamic memory allocation and pointer structures safely.",
+      "Understanding tree properties such as height, depth, and size.",
+      "Building reusable and modular data structure functions.",
+      "Translating theoretical binary tree concepts into working C code."
+    ],
+    "categoryIds": [
+      "systems-cshell"
+    ],
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "binary-trees",
+    "title": "الأشجار الثنائية (C)",
+    "description": "تنفيذ بلغة C لهياكل البيانات الخاصة بالأشجار الثنائية والعمليات الأساسية مثل التصفح (Traversal) والإدراج والتحليل.",
+    "fullDescription": "Binary Trees هو مشروع هياكل بيانات منخفض المستوى مكتوب بلغة C يركز على تنفيذ وفهم مفهوم الأشجار الثنائية. يتضمن بناء وتعديل عقد الأشجار الثنائية، وتنفيذ طرق التصفح المختلفة مثل pre-order و in-order و post-order، بالإضافة إلى تنفيذ عمليات أساسية مثل حساب الارتفاع، الحجم، والعلاقات بين العقد. يعزز المشروع فهم حل المشكلات باستخدام recursion، وإدارة الذاكرة، وهياكل البيانات الأساسية في علوم الحاسب.",
+    "challenges": [
+      "تنفيذ خوارزميات التصفح التكراري (recursion) للأشجار الثنائية بلغة C.",
+      "إدارة تخصيص الذاكرة والدوال المؤشرية بشكل آمن.",
+      "فهم خصائص الأشجار مثل الارتفاع والعمق والحجم.",
+      "بناء دوال قابلة لإعادة الاستخدام ومنظمة لهياكل البيانات.",
+      "تحويل المفاهيم النظرية للأشجار الثنائية إلى كود عملي."
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "en": {
+    "id": "hasfound",
+    "title": "HasFound — Al-Sharbately Charity Foundation",
+    "description": "Ongoing editorial operations, structured news publishing, and content governance for Al-Sharbately Charity Foundation's bilingual WordPress portal.",
+    "featured": true,
+    "featuredPro": false,
+    "categoryIds": [
+      "wordpress"
+    ],
+    "techStack": [
+      "WordPress",
+      "PHP",
+      "Editorial Ops",
+      "Bilingual CMS",
+      "Accessibility"
+    ],
+    "liveUrl": "https://hasfound.org/",
+    "icon": "🕌",
+    "primaryRole": "WordPress Content & Operations Engineer",
+    "coreTech": "WordPress CMS",
+    "category": "Client / Charity Portal",
+    "timeline": "Ongoing",
+    "kind": "client",
+    "status": "published",
+    "fullDescription": "Managed ongoing content operations, news publishing workflows, and editorial maintenance for HasFound (مؤسسة الشربتلي الخيرية). Ensured high-reliability updates for charitable initiatives, structured announcements, and accessible bilingual formatting so donors and beneficiaries can navigate programs effortlessly.",
+    "challenges": "Maintaining strict editorial consistency, zero-downtime publishing cadences, and accessible typography/RTL-LTR alignment across frequent charity news and campaign updates.",
+    "highlights": [
+      "Structured news & campaign publishing workflows with consistent editorial standards",
+      "Bilingual Arabic/English clarity with RTL-first layout verification",
+      "Proactive content audits, broken-link prevention, and media optimization"
+    ],
+    "metrics": [
+      {
+        "label": "Role",
+        "value": "Content & Ops"
+      },
+      {
+        "label": "Reliability",
+        "value": "99.9% Uptime"
+      },
+      {
+        "label": "Editorial",
+        "value": "Bilingual AR/EN"
+      }
+    ]
+  },
+  "ar": {
+    "title": "HasFound — مؤسسة الشربتلي الخيرية",
+    "description": "إدارة العمليات التحريرية المستمرة ونشر الأخبار والتحديثات وحوكمة المحتوى للبوابة الإلكترونية لمؤسسة الشربتلي الخيرية على ووردبريس.",
+    "primaryRole": "مهندس محتوى وتشغيل ووردبريس",
+    "category": "بوابة عملاء / مؤسسة خيرية",
+    "timeline": "مستمر",
+    "fullDescription": "تولّي عمليات إدارة المحتوى اليومية، ونشر الأخبار والتقارير، والصيانة التحريرية لبوابة مؤسسة الشربتلي الخيرية (HasFound). ضمان موثوقية النشر وتنظيم الحملات الخيرية بوضوح وسهولة وصول للمتبرعين والمستفيدين.",
+    "challenges": "الحفاظ على اتساق المحتوى التحريري، وسرعة نشر الأخبار دون أخطاء، وضمان توافق التنسيق العربي (RTL) وسهولة القراءة عبر مختلف الأجهزة.",
+    "highlights": [
+      "تنظيم مسارات نشر الأخبار والحملات الخيرية وفق معايير تحريرية دقيقة",
+      "وضوح ثنائي اللغة مع مراجعة مستمرة لتنسيق RTL",
+      "تدقيق دوري للمحتوى والروابط وتحسين الوسائط لسرعة التصفح"
+    ]
+  }
+}

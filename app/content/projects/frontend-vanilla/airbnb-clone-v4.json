@@ -1,0 +1,41 @@
+{
+  "en": {
+    "id": "airbnb-clone-v4",
+    "title": "AirBnB Clone v4",
+    "description": "A front-end clone of the AirBnB platform built using HTML, CSS, and JavaScript to practice UI development and DOM manipulation.",
+    "techStack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/AirBnB_clone_v4",
+    "fullDescription": "AirBnB Clone v4 is a front-end project built while learning HTML, CSS, and JavaScript. It replicates key UI components of the AirBnB platform to practice responsive design, layout structuring, and DOM manipulation. The project focuses on building interactive user interfaces, handling dynamic content with JavaScript, and improving understanding of how real-world web applications structure their front-end architecture.",
+    "challenges": [
+      "Recreating complex UI layouts using only HTML and CSS.",
+      "Handling dynamic UI updates using vanilla JavaScript.",
+      "Structuring components for a scalable front-end layout.",
+      "Ensuring responsive design across different screen sizes.",
+      "Simulating real-world application behavior without frameworks."
+    ],
+    "categoryIds": [
+      "frontend-vanilla"
+    ],
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "airbnb-clone-v4",
+    "title": "نسخة AirBnB (النسخة 4)",
+    "description": "نسخة واجهة أمامية من منصة AirBnB تم تطويرها باستخدام HTML و CSS و JavaScript بهدف التدريب على بناء واجهات المستخدم والتعامل مع DOM.",
+    "fullDescription": "AirBnB Clone v4 هو مشروع واجهة أمامية تم تطويره أثناء تعلم HTML و CSS و JavaScript. يقوم بمحاكاة مكونات واجهة مستخدم رئيسية لمنصة AirBnB بهدف التدريب على تصميم الواجهات المتجاوبة، وتنظيم التخطيطات، والتعامل مع DOM. يركز المشروع على بناء واجهات تفاعلية، معالجة المحتوى الديناميكي باستخدام JavaScript، وفهم كيفية تنظيم تطبيقات الويب الحقيقية لطبقة الواجهة الأمامية.",
+    "challenges": [
+      "إعادة بناء واجهات معقدة باستخدام HTML و CSS فقط.",
+      "التعامل مع تحديثات الواجهة الديناميكية باستخدام JavaScript النقي.",
+      "تنظيم المكونات لبناء واجهة قابلة للتوسع.",
+      "ضمان تصميم متجاوب عبر مختلف أحجام الشاشات.",
+      "محاكاة سلوك تطبيقات حقيقية بدون استخدام أطر عمل."
+    ]
+  }
+}

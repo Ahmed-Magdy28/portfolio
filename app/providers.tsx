@@ -1,6 +1,7 @@
 'use client';
 
 import { type ReactNode, useEffect } from 'react';
+import { MotionConfig } from 'motion/react';
 import { Provider } from 'react-redux';
 import { HelmetProvider } from 'react-helmet-async';
 import { store } from './store';
@@ -44,15 +45,17 @@ export function Providers({
   children: ReactNode;
 }) {
   return (
-    <Provider store={store}>
-      <HelmetProvider>
-        <RootDataProvider data={rootData}>
-          <StoreSynchronizer>
-            {children}
-            <Toaster position="bottom-right" richColors />
-          </StoreSynchronizer>
-        </RootDataProvider>
-      </HelmetProvider>
-    </Provider>
+    <MotionConfig reducedMotion="user">
+      <Provider store={store}>
+        <HelmetProvider>
+          <RootDataProvider data={rootData}>
+            <StoreSynchronizer>
+              {children}
+              <Toaster position="bottom-right" richColors />
+            </StoreSynchronizer>
+          </RootDataProvider>
+        </HelmetProvider>
+      </Provider>
+    </MotionConfig>
   );
 }

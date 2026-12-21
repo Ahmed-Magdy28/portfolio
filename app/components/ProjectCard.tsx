@@ -9,6 +9,7 @@ interface ProjectCardProps {
   index: number;
   liveLabel: string;
   sourceLabel: string;
+  categorySlug?: string;
 }
 
 export const ProjectCard = ({
@@ -16,8 +17,10 @@ export const ProjectCard = ({
   index,
   liveLabel,
   sourceLabel,
+  categorySlug,
 }: ProjectCardProps) => {
   const displayIndex = (index + 1).toString().padStart(2, "0");
+  const targetCategory = categorySlug || project.categoryIds?.[0] || "other";
 
   return (
     <motion.div
@@ -34,7 +37,7 @@ export const ProjectCard = ({
       <div className="relative h-full bg-white dark:bg-gray-950 rounded-[2.5rem] border border-gray-100 dark:border-gray-800 transition-all duration-700 group-hover:border-blue-500/30 group-hover:shadow-[0_40px_100px_-20px_rgba(0,0,0,0.15)] dark:group-hover:shadow-[0_40px_100px_-20px_rgba(0,0,0,0.5)] overflow-hidden flex flex-col">
         {/* Main Card Link - stretched across the card */}
         <Link
-          to={`/projects/${project.id}`}
+          to={`/projects/${targetCategory}/${project.id}`}
           className="absolute inset-0 z-10"
           aria-label={project.title}
         />
@@ -44,11 +47,16 @@ export const ProjectCard = ({
           <div className="absolute top-[-100%] left-[-100%] w-[300%] h-[300%] bg-[linear-gradient(45deg,transparent_45%,rgba(255,255,255,0.1)_50%,transparent_55%)] animate-[shine_3s_infinite]" />
         </div>
 
-        {/* Index Number */}
-        <div className="absolute top-8 left-8 z-20 mix-blend-difference pointer-events-none">
-          <span className="text-[9px] font-black tracking-[0.4em] text-white/30 uppercase">
+        {/* Index Number & Kind Badge */}
+        <div className="absolute top-6 left-6 right-6 z-20 flex items-center justify-between pointer-events-none">
+          <span className="text-[9px] font-black tracking-[0.4em] text-white/40 mix-blend-difference uppercase">
             Work {displayIndex}
           </span>
+          {(project.kind === "plugin" || project.kind === "client") && (
+            <span className="rounded-full bg-gray-950/75 backdrop-blur-md px-3 py-1 text-[9px] font-black uppercase tracking-widest text-white border border-white/10">
+              {project.kind === "plugin" ? "WordPress Plugin" : "Client Site"}
+            </span>
+          )}
         </div>
 
         {/* Visual Canvas */}

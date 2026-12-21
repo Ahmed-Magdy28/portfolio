@@ -1,0 +1,51 @@
+{
+  "en": {
+    "id": "project-1779138389822",
+    "title": "Omnifood",
+    "description": "An AI-powered food subscription service that delivers healthy, personalized meals year-round based on user preferences and dietary needs.",
+    "featured": false,
+    "techStack": [
+      "HTML5 (Semantic Structure)",
+      "CSS3 (Flexbox, CSS Grid, Custom Properties)",
+      "JavaScript (Vanilla JS)"
+    ],
+    "categoryIds": [
+      "frontend-vanilla"
+    ],
+    "fullDescription": "Omnifood is a modern web project for an AI-powered food subscription service that generates fully personalized weekly meal plans. It allows users to receive diets tailored to their preferences and nutritional needs, including vegan, keto, paleo, and gluten-free options. The project features a modern, clean, and responsive UI designed for a smooth user experience across all devices. It is built using HTML, CSS, and vanilla JavaScript to handle interactions such as mobile navigation and smooth scrolling.",
+    "challenges": [
+      "Building a modern and responsive UI using CSS Grid and Flexbox.",
+      "Structuring CSS into maintainable and scalable files.",
+      "Implementing smooth scrolling and navigation interactions.",
+      "Optimizing performance using modern image formats like WebP.",
+      "Ensuring consistent responsive behavior across all devices and screen sizes."
+    ],
+    "category": "other",
+    "primaryRole": "software engineer",
+    "coreTech": "HTML/CSS/JS",
+    "timeline": "Q2 2026",
+    "icon": "https://omnifood-gray-delta.vercel.app/img/favicon-64-64.png",
+    "image": "/uploads/b71987c2304d76f8840323bbb2788bef.png",
+    "liveUrl": "https://omnifood-gray-delta.vercel.app/",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/Omnifood",
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "project-1779138389822",
+    "title": "Omnifood",
+    "description": "خدمة اشتراك طعام مدعومة بالذكاء الاصطناعي تقدم وجبات صحية مخصصة طوال أيام السنة بناءً على تفضيلاتك واحتياجاتك الغذائية.",
+    "fullDescription": "Omnifood هو مشروع ويب حديث لخدمة اشتراك الطعام يعتمد على الذكاء الاصطناعي لتقديم خطط وجبات أسبوعية مخصصة بالكامل للمستخدم. يتيح النظام إنشاء نظام غذائي يناسب احتياجات المستخدم وتفضيلاته الغذائية مثل النباتي، الكيتو، باليو، وخالي من الجلوتين. يتميز المشروع بواجهة مستخدم حديثة وجذابة مع تجربة استخدام سلسة ومتجاوبة بالكامل على جميع الأجهزة. يعتمد على HTML وCSS الحديثة مع JavaScript بسيط لإدارة التفاعل مثل القائمة المتحركة والتنقل السلس داخل الصفحة.",
+    "challenges": [
+      "تصميم واجهة مستخدم حديثة ومتجاوبة باستخدام CSS Grid وFlexbox.",
+      "تنظيم الأكواد بين ملفات CSS المختلفة وتحسين قابلية الصيانة.",
+      "تنفيذ تجربة مستخدم سلسة عبر التنقل والـ smooth scrolling.",
+      "تحسين الأداء باستخدام صور محسنة وصيغ حديثة مثل WebP.",
+      "التأكد من توافق التصميم عبر مختلف الأجهزة وأحجام الشاشات."
+    ],
+    "primaryRole": "software engineer",
+    "category": "other",
+    "timeline": "Q2 2026"
+  }
+}

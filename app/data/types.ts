@@ -103,6 +103,14 @@ export interface EducationItem {
   highlights: string[];
 }
 
+export type ProjectKind = "client" | "plugin" | "app";
+export type ProjectStatus = "published" | "draft";
+
+export interface ProjectMetric {
+  label: string;
+  value: string;
+}
+
 export interface Project {
   id: string;
   title: string;
@@ -122,6 +130,36 @@ export interface Project {
   coreTech?: string;
   category?: string;
   timeline?: string;
+  kind?: ProjectKind;
+  status?: ProjectStatus;
+  highlights?: string[];
+  metrics?: ProjectMetric[];
+  updatedAt?: string;
+}
+
+export interface ProjectManifestEntry {
+  slug: string;
+  primaryCategory: string;
+  categoryIds: string[];
+  kind: ProjectKind;
+  status: ProjectStatus;
+  featured: boolean;
+  featuredPro: boolean;
+  titleEn: string;
+  titleAr: string;
+  summaryEn: string;
+  summaryAr: string;
+  techStack: string[];
+  image?: string;
+  icon?: string;
+  liveUrl?: string;
+  sourceUrl?: string;
+  updatedAt: string;
+}
+
+export interface LocalizedProjectRecord {
+  en: Project;
+  ar?: Partial<Project>;
 }
 
 export interface Language {

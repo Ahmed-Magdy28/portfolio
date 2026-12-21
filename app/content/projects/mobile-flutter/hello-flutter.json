@@ -1,0 +1,38 @@
+{
+  "en": {
+    "id": "hello-flutter",
+    "title": "Hello Flutter",
+    "description": "A beginner Flutter project created to learn basic widget structure and app setup.",
+    "techStack": [
+      "Flutter",
+      "Dart"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/hello_flutter",
+    "fullDescription": "Hello Flutter is an introductory project built while learning Flutter fundamentals. It focuses on understanding the basic project structure, widget tree, and how a Flutter application is initialized and rendered. The project serves as a starting point for exploring Flutter development and building more complex applications.",
+    "challenges": [
+      "Understanding Flutter project structure and setup.",
+      "Learning how widgets build the UI tree.",
+      "Running and debugging a Flutter application.",
+      "Getting familiar with Dart syntax and Flutter basics."
+    ],
+    "categoryIds": [
+      "mobile-flutter"
+    ],
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "hello-flutter",
+    "title": "مرحبًا Flutter",
+    "description": "مشروع Flutter للمبتدئين تم إنشاؤه لتعلم هيكل الـ widgets الأساسي وإعداد التطبيق.",
+    "fullDescription": "Hello Flutter هو مشروع تمهيدي تم تطويره أثناء تعلم أساسيات Flutter. يركز على فهم هيكل المشروع الأساسي، شجرة الـ widgets، وكيف يتم تهيئة تطبيق Flutter وعرضه. يعتبر المشروع نقطة بداية لاستكشاف تطوير Flutter وبناء تطبيقات أكثر تعقيدًا لاحقًا.",
+    "challenges": [
+      "فهم هيكل مشروع Flutter وطريقة الإعداد.",
+      "تعلم كيفية بناء واجهة المستخدم باستخدام شجرة الـ widgets.",
+      "تشغيل التطبيق وتصحيح الأخطاء (Debugging).",
+      "التعرف على أساسيات لغة Dart وFlutter."
+    ]
+  }
+}

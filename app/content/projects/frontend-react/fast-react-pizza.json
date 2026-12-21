@@ -1,0 +1,41 @@
+{
+  "en": {
+    "id": "fast-react-pizza",
+    "title": "Fast React Pizza",
+    "description": "A React-based pizza ordering application demonstrating routing, state management, and dynamic UI interactions.",
+    "techStack": [
+      "React",
+      "TypeScript",
+      "React Router",
+      "Redux"
+    ],
+    "liveUrl": "https://fast-react-pizza-orcin-kappa.vercel.app/",
+    "sourceUrl": "https://github.com/Ahmed-Magdy28/fast-react-pizza",
+    "fullDescription": "Fast React Pizza is a frontend application built while learning React, focusing on core concepts such as routing, global state management, and component-based architecture. The app allows users to browse a menu, add items to a cart, and place orders through a smooth and interactive UI. It uses React Router for navigation and Redux for managing global state like the shopping cart and order data. The project emphasizes clean component structure, predictable state flow, and reusable UI patterns, making it a strong foundation for building scalable React applications.",
+    "challenges": [
+      "Understanding and implementing global state management using Redux.",
+      "Structuring components for scalability and reusability.",
+      "Managing navigation and dynamic routes using React Router.",
+      "Handling user interactions like cart updates and order flow smoothly."
+    ],
+    "categoryIds": [
+      "frontend-react"
+    ],
+    "image": "/uploads/fdbf5a672f87e126f1afb57f0c6b1934.png",
+    "kind": "app",
+    "status": "published",
+    "updatedAt": "2026-12-21T12:49:14.438Z"
+  },
+  "ar": {
+    "id": "fast-react-pizza",
+    "title": "Fast React Pizza",
+    "description": "تطبيق طلب بيتزا مبني باستخدام React يوضح مفاهيم التوجيه (Routing)، إدارة الحالة، والتفاعلات الديناميكية لواجهة المستخدم.",
+    "fullDescription": "Fast React Pizza هو تطبيق واجهة أمامية تم تطويره أثناء تعلم React, مع التركيز على المفاهيم الأساسية مثل التوجيه (Routing), إدارة الحالة العامة (Global State Management), وبنية المكونات (Component-based Architecture). يتيح التطبيق للمستخدمين تصفح قائمة الطعام, إضافة العناصر إلى سلة المشتريات, وإتمام الطلب من خلال واجهة سلسة وتفاعلية. يستخدم React Router للتنقل بين الصفحات, وRedux لإدارة الحالة العامة مثل سلة المشتريات وبيانات الطلبات. يركز المشروع على كتابة مكونات منظمة وقابلة لإعادة الاستخدام مع تدفق بيانات واضح وقابل للتوقع, مما يجعله أساسًا قويًا لبناء تطبيقات React قابلة للتوسع.",
+    "challenges": [
+      "فهم وتنفيذ إدارة الحالة العامة باستخدام Redux.",
+      "تنظيم المكونات بطريقة قابلة للتوسع وإعادة الاستخدام.",
+      "إدارة التنقل والمسارات الديناميكية باستخدام React Router.",
+      "التعامل مع تفاعلات المستخدم مثل تحديث سلة المشتريات وسير عملية الطلب بسلاسة."
+    ]
+  }
+}

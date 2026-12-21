@@ -4,8 +4,17 @@ interface VideoPlayerProps {
 }
 
 export const VideoPlayer = ({ url, title }: VideoPlayerProps) => {
-  const getYouTubeEmbedUrl = (url: string): string => {
-    const videoIdMatch = url.match(
+  const getYouTubeEmbedUrl = (rawUrl: string): string | null => {
+    try {
+      const parsed = new URL(rawUrl);
+      if (parsed.protocol !== "https:" && parsed.protocol !== "http:") {
+        return null;
+      }
+    } catch {
+      return null;
+    }
+
+    const videoIdMatch = rawUrl.match(
       /(?:youtube\.com\/(?:[^\/]+\/.+\/|(?:v|e(?:mbed)?)\/|.*[?&]v=)|youtu\.be\/)([^"&?\/\s]{11})/
     );
 
@@ -13,10 +22,13 @@ export const VideoPlayer = ({ url, title }: VideoPlayerProps) => {
       return `https://www.youtube.com/embed/${videoIdMatch[1]}`;
     }
 
-    return url;
+    return rawUrl;
   };
 
   const embedUrl = getYouTubeEmbedUrl(url);
+  if (!embedUrl) {
+    return null;
+  }
 
   return (
     <div className="relative w-full rounded-lg overflow-hidden bg-gray-100 dark:bg-gray-900">
